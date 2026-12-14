@@ -1,0 +1,5 @@
+// CUSTOM IMAGE HINT: Make a quick save while playing the level, copy SAVE/quick.tga to the same directory as the level, and rename it to match the level name.
+
+"name"		"Cage 'O Balls"
+"author"	"Jeep Barnett"
+"comment"	"It's a cage full of deadly energy balls!"

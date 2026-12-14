@@ -1,0 +1,15 @@
+particles_manifest
+{
+	"file"		"particles/blood_impact.pcf"
+
+	"file"		"particles/portalgun.pcf"
+
+	"file"		"particles/portal_projectile.pcf"
+
+	"file"		"particles/portals.pcf"
+
+	"file"		"particles/cleansers.pcf"
+	"file"		"particles/fire_01.pcf"
+
+	"file"		"particles/brain_flash_effects.pcf"
+}

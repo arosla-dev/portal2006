@@ -1,0 +1,218 @@
+// sample animation script
+//
+//
+// commands:
+//	Animate <panel name> <variable> <target value> <interpolator> <start time> <duration>
+//		variables:
+//			FgColor
+//			BgColor
+//			Position
+//			Size
+//			Blur		(hud panels only)
+//			TextColor	(hud panels only)
+//			Ammo2Color	(hud panels only)
+//			Alpha		(hud weapon selection only)
+//			SelectionAlpha  (hud weapon selection only)
+//			TextScan	(hud weapon selection only)
+//
+//		interpolator:
+//			Linear
+//			Accel - starts moving slow, ends fast
+//			Deaccel - starts moving fast, ends slow
+//
+//	RunEvent <event name> <start time>
+//		starts another even running at the specified time
+//
+//	StopEvent <event name> <start time>
+//		stops another event that is current running at the specified time
+//
+//	StopAnimation <panel name> <variable> <start time>
+//		stops all animations refering to the specified variable in the specified panel
+//
+//	StopPanelAnimations <panel name> <start time>
+//		stops all active animations operating on the specified panel
+//
+//
+// Useful game console commands:
+//	cl_Animationinfo <hudelement name> or <panelname> 
+//		displays all the animatable variables for the hud element
+//
+
+
+// Position main menu prior to revealing it
+
+event InitializeUILayout
+{
+	Animate MenuBackground	Position	"75 235"	Linear	0.0 	0.0
+	Animate	MenuBackground	Size		"130 80"	Linear	0.0	0.0
+	Animate GameMenu	Position	"80 230"	Linear	0.0	0.0
+	Animate MenuBackground	Alpha		"0"		Linear	0.0	0.0
+}
+
+// 
+event OpenMainMenu
+{	
+	Animate MenuBackground	Position	"75 235"	Linear	0.0 	0.0
+	Animate	MenuBackground	Size		"130 80"	Linear	0.0	0.0
+	Animate GameMenu	Position	"80 230"	Linear	0.0	0.0
+	RunEvent	BackgroundFadeIn				0.0
+
+	RunEvent	ShowMainMenu	0.0
+}
+
+event TransitionToMainMenu
+{
+	Animate GameMenu	Position	"80 230"	Linear	0.0	0.0
+	Animate MenuBackground	Position	"75 235"	Linear	0.4 	0.4
+	Animate	MenuBackground	Size		"130 80"	Linear	0.4	0.4
+	RunEvent	BackgroundFadeIn				0.4
+
+	RunEvent	ShowMainMenu	0.8
+}
+
+event OpenNewGameDialog
+{
+	RunEvent	HideMainMenu	0.0
+	
+	Animate MenuBackground	Position	"160 140"	Linear	0.4	0.4
+	Animate	MenuBackground	Size		"533 200"	Linear	0.4	0.4
+	RunEvent	BackgroundFadeOut				0.4
+}
+
+event CloseNewGameDialog
+{
+	RunEvent	FooterOut					0.4
+	RunEvent	BackgroundFadeIn				0.4
+}
+
+event OpenPauseMenu
+{
+	Animate MenuBackground	Position	"75 235"	Linear	0.0 	0.0
+	Animate	MenuBackground	Size		"130 100"	Linear	0.0	0.0
+	Animate GameMenu	Position	"80 230"	Linear	0.0	0.0
+
+	RunEvent	HideAll	0.0
+
+	Animate GameMenu	Alpha	"255"		Linear	0.2	0.3
+	Animate	GameMenuButton	Alpha	"255"		Linear	0.2	0.3
+	Animate	GameMenuButton2	Alpha	"255"		Linear	0.2	0.3
+	Animate MenuBackground	Alpha	"255"		Linear	0.2	0.3
+	RunEvent	BackgroundFadeOut			0.0
+}
+
+event TransitionToPauseMenu
+{
+	Animate GameMenu	Position	"80 230"	Linear	0.0	0.0
+	Animate MenuBackground	Position	"75 235"	Linear	0.4 	0.4
+	Animate	MenuBackground	Size		"130 100"	Linear	0.4	0.4
+
+	RunEvent	ShowMainMenu	0.8
+}
+
+event ResumeGame
+{
+	Animate GameMenu	Alpha	"0"		Linear	0.0	0.3
+	Animate	GameMenuButton	Alpha	"0"		Linear	0.0	0.3
+	Animate	GameMenuButton2	Alpha	"0"		Linear	0.0	0.3
+	Animate MenuBackground	Alpha	"0"		Linear	0.0	0.3
+	RunEvent	BackgroundFadeIn			0.0
+}
+
+event Play
+{
+	Animate NewGameDialog	Alpha	"0"		Linear	0.0	0.3
+	Animate MenuBackground	Alpha	"0"		Linear	0.0	0.3
+	RunEvent	BackgroundFadeIn			0.0
+}
+
+event QuitNoConfirm
+{
+//	Animate BaseGameUIPanel m_flBackgroundFillAlpha "255"		Linear	0.0	2.4
+
+	Animate MenuBackground	Alpha	"0"		Linear	0.0	0.6
+	RunEvent	HideMainMenu				0.0
+}
+
+event	HideMainMenu
+{
+	Animate GameMenu	Alpha	"0"		Linear	0.0	0.4
+	Animate	GameMenuButton	Alpha	"0"		Linear	0.0	0.4
+	Animate	GameMenuButton2	Alpha	"0"		Linear	0.0	0.4
+}
+
+event	ShowMainMenu
+{
+	Animate GameMenu	Alpha	"255"		Linear	0.0	0.4
+	Animate	GameMenuButton	Alpha	"255"		Linear	0.0	0.4
+	Animate	GameMenuButton2	Alpha	"255"		Linear	0.0	0.4
+	Animate MenuBackground	Alpha	"255"		Linear	0.0	0.4
+}
+
+event	HideAll
+{
+	Animate GameMenu	Alpha	"0"		Linear	0.0	0.0
+	Animate	GameMenuButton	Alpha	"0"		Linear	0.0	0.0
+	Animate	GameMenuButton2	Alpha	"0"		Linear	0.0	0.0
+	Animate MenuBackground	Alpha	"0"		Linear	0.0	0.0
+	Animate NewGameDialog	Alpha	"0"		Linear	0.0	0.0
+	Animate BaseGameUIPanel m_flBackgroundFillAlpha "0"	Linear	0.0	0.0
+}
+
+event 	BackgroundFadeOut
+{
+	Animate BaseGameUIPanel m_flBackgroundFillAlpha "120"		Linear	0.0	0.4
+}
+
+event	BackgroundFadeIn
+{
+	Animate BaseGameUIPanel m_flBackgroundFillAlpha "0"		Linear	0.0	0.4
+}
+
+event	BackgroundFullFadeOut
+{
+	Animate BaseGameUIPanel m_flBackgroundFillAlpha "255"		Linear	0.0	0.4
+}
+
+event	Dummy
+{
+	Animate BaseGameUIPanel m_flBackgroundFillAlpha "255"		Linear	0.0	0.4
+}
+
+
+
+
+//event OpenOptionsMenu
+//{
+//	RunEvent	HideMainMenu	0.0
+//
+//	Animate MenuBackground	Position	"345 150"	Linear	0.4	0.4
+//	Animate	MenuBackground	Size		"165 120"	Linear	0.4	0.4
+//}
+
+event CloseOptionsMenu
+{
+	Animate OptionsMenu	Alpha		"0"		Linear	0.0	0.4
+
+	Animate MenuBackground	Position	"75 235"	Linear	0.4	0.4
+	Animate	MenuBackground	Size		"130 80"	Linear	0.4	0.4
+
+	RunEvent	ShowMainMenu	0.8
+}
+
+event OpenOptionsSubGame
+{
+}
+event CloseOptionsSubGame
+{
+	RunEvent	OpenOptionsMenu 0.0
+}
+
+event FooterIn
+{
+	Animate Footer		Position	"200 320"	Linear	0.0 0.4
+}
+event FooterOut
+{
+	Animate Footer		Position	"200 500"	Linear	0.0 0.4
+}
+

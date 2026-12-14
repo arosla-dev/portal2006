@@ -1,0 +1,64 @@
+map: default
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d1_trainstation_04
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d1_canals_10
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_01
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_03
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_04
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_05
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_07
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_08
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_09
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_10
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_11
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12
+
+map: d2_coast_12
+	vbsp:
+	vvis:	-mpi -mpi_waittime 12 -fast
+	vrad:	-staticproppolys -staticproplighting -both -mpi -mpi_waittime 12

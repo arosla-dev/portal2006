@@ -1,0 +1,6 @@
+// CUSTOM IMAGE HINT: The custom image for a folder must be called foldericon.tga!
+// HINT: This file must be called folderinfo.txt!
+
+"name"		"Awesome Levels"
+"author"	"Jeep Barnett"
+"comment"	"Here's a bunch of really hard levels to challenge you!"

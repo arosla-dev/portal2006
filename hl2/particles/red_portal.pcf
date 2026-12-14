@@ -1,0 +1,413 @@
+<!-- DMXVersion keyvalues2_v1 -->
+"DmeElement"
+{
+	"id" "elementid" "143fa6b3-5366-4b46-89f9-817012595fb4"
+	"name" "string" "untitled"
+	"editorType" "string" "particleSystemDefinitionList"
+	"particleSystemDefinitions" "element_array" 
+	[
+		"DmeParticleSystemDefinition"
+		{
+			"id" "elementid" "9220f060-bef8-4ef4-88e4-8bc68b8bba62"
+			"name" "string" "red_portal"
+			"material" "string" "effects\\redflare.vmt"
+			"children" "element_array" 
+			[
+			]
+			"color" "color" "255 255 255 40"
+			"operators" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "20bc9e95-44f1-4231-b6e3-8224622d2ca7"
+					"name" "string" "basic_movement"
+					"functionName" "string" "basic_movement"
+					"gravity" "vector3" "0 0 25"
+					"drag" "float" "0"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"max constraint passes" "int" "3"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "a840a44f-272f-41f6-8c8b-aecc8c025cdc"
+					"name" "string" "alpha_fade"
+					"functionName" "string" "alpha_fade"
+					"start_alpha" "float" "1"
+					"end_alpha" "float" "0"
+					"start_fade_in_time" "float" "0"
+					"end_fade_in_time" "float" "0.5"
+					"start_fade_out_time" "float" "0.5"
+					"end_fade_out_time" "float" "1"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "221b5bb4-71c6-4cd7-9a36-84234a602430"
+					"name" "string" "radius_scale"
+					"functionName" "string" "radius_scale"
+					"ease_in_and_out" "bool" "0"
+					"start_time" "float" "0.0500000007"
+					"end_time" "float" "1"
+					"radius_start_scale" "float" "1"
+					"radius_end_scale" "float" "1"
+					"scale_bias" "float" "0.5"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				}
+			]
+			"renderers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "cc8ab96b-23c3-4fb2-9ec3-1cac88fe77d1"
+					"name" "string" "render_sprite_trail"
+					"functionName" "string" "render_sprite_trail"
+					"animation rate" "float" "0.1000000015"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				}
+			]
+			"initializers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "57390e60-df2a-4dde-b198-0681bb1af246"
+					"name" "string" "rotation_random"
+					"functionName" "string" "rotation_random"
+					"rotation_initial" "float" "0"
+					"rotation_offset_min" "float" "0"
+					"rotation_offset_max" "float" "360"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"rotation_random_exponent" "float" "1"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "bd7119a6-b693-4422-84f4-ed1f5c5bd95f"
+					"name" "string" "lifetime_random"
+					"functionName" "string" "lifetime_random"
+					"lifetime_min" "float" "1"
+					"lifetime_max" "float" "2"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"lifetime_random_exponent" "float" "1"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "9c6f8535-6c0c-4fe4-ba4c-df973fda159c"
+					"name" "string" "position_within_box"
+					"functionName" "string" "position_within_box"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"min" "vector3" "-54 -54 -5"
+					"max" "vector3" "54 54 5"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "896f2340-c925-4c5f-9d76-201befac01c0"
+					"name" "string" "trail_length_random"
+					"functionName" "string" "trail_length_random"
+					"length_min" "float" "0.1000000015"
+					"length_max" "float" "0.5"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"length_random_exponent" "float" "25"
+				}
+			]
+			"emitters" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "33ff2e3d-ef4d-4952-a434-deec48831229"
+					"name" "string" "emit_continuously"
+					"functionName" "string" "emit_continuously"
+					"emission_start_time" "float" "0"
+					"emission_rate" "float" "500"
+					"emission_duration" "float" "0"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				}
+			]
+			"forces" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "d0830826-bfb2-46ba-a389-147ba4eaf6ac"
+					"name" "string" "twist around axis"
+					"functionName" "string" "twist around axis"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"amount of force" "float" "50"
+					"twist axis" "vector3" "0 0 1"
+				}
+			]
+			"constraints" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "f6fa90fe-e930-4b8f-8234-f832af22ae1b"
+					"name" "string" "Constrain distance to control point"
+					"functionName" "string" "Constrain distance to control point"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"control point number" "int" "0"
+					"minimum distance" "float" "50"
+					"maximum distance" "float" "54"
+				}
+			]
+			"preventNameBasedLookup" "bool" "0"
+			"max_particles" "int" "1000"
+			"initial_particles" "int" "5"
+			"bounding_box_control_point" "int" "0"
+			"bounding_box_min" "vector3" "-40 -40 -40"
+			"bounding_box_max" "vector3" "40 40 40"
+			"radius" "float" "10"
+			"rotation" "float" "0"
+			"rotation_speed" "float" "0"
+			"sequence_number" "int" "0"
+		},
+		"DmeParticleSystemDefinition"
+		{
+			"id" "elementid" "bdc8cbab-9df2-4e5e-aed1-b598fd92a9ae"
+			"name" "string" "portal_edge"
+			"material" "string" "effects\\redflare.vmt"
+			"children" "element_array" 
+			[
+				"DmeParticleChild"
+				{
+					"id" "elementid" "72f05bcb-7330-440c-9a77-c028250b4e7c"
+					"name" "string" "vortex"
+					"child" "DmeParticleSystemDefinition"
+					{
+						"id" "elementid" "658cdb8f-8828-4326-92fa-9a2bacd77a90"
+						"name" "string" "vortex"
+						"material" "string" "vgui/white"
+						"children" "element_array" 
+						[
+						]
+						"color" "color" "255 255 255 255"
+						"operators" "element_array" 
+						[
+						]
+						"renderers" "element_array" 
+						[
+						]
+						"initializers" "element_array" 
+						[
+						]
+						"emitters" "element_array" 
+						[
+							"DmeParticleOperator"
+							{
+								"id" "elementid" "70d2c623-79ad-42c5-b7c9-a8c9e37e68a6"
+								"name" "string" "emit_continuously"
+								"functionName" "string" "emit_continuously"
+								"emission_start_time" "float" "0"
+								"emission_rate" "float" "100"
+								"emission_duration" "float" "0"
+								"operator start fadein" "float" "0"
+								"operator end fadein" "float" "0"
+								"operator start fadeout" "float" "0"
+								"operator end fadeout" "float" "0"
+							}
+						]
+						"forces" "element_array" 
+						[
+							"DmeParticleOperator"
+							{
+								"id" "elementid" "ead16f5a-183b-4ef2-93a0-2580b9fcbd6e"
+								"name" "string" "twist around axis"
+								"functionName" "string" "twist around axis"
+								"operator start fadein" "float" "0"
+								"operator end fadein" "float" "0"
+								"operator start fadeout" "float" "0"
+								"operator end fadeout" "float" "0"
+								"amount of force" "float" "500"
+								"twist axis" "vector3" "0 0 1"
+							}
+						]
+						"constraints" "element_array" 
+						[
+						]
+						"preventNameBasedLookup" "bool" "0"
+						"max_particles" "int" "1000"
+						"initial_particles" "int" "0"
+						"bounding_box_control_point" "int" "0"
+						"bounding_box_min" "vector3" "-10 -10 -10"
+						"bounding_box_max" "vector3" "10 10 10"
+						"radius" "float" "5"
+						"rotation" "float" "0"
+						"rotation_speed" "float" "0"
+						"sequence_number" "int" "0"
+					}
+					
+					"delay" "float" "0"
+				}
+			]
+			"color" "color" "255 255 255 255"
+			"operators" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "72f8e2bb-3985-4eb1-af3f-8a24f3d98367"
+					"name" "string" "alpha_fade"
+					"functionName" "string" "alpha_fade"
+					"start_alpha" "float" "1"
+					"end_alpha" "float" "0"
+					"start_fade_in_time" "float" "0"
+					"end_fade_in_time" "float" "0.5"
+					"start_fade_out_time" "float" "0.5"
+					"end_fade_out_time" "float" "1"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "70daa170-a3c6-40f4-8339-1f070152c5ad"
+					"name" "string" "basic_movement"
+					"functionName" "string" "basic_movement"
+					"gravity" "vector3" "0 0 0"
+					"drag" "float" "0"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"max constraint passes" "int" "3"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "9d30aa22-33e8-4e47-98a6-af1864e01885"
+					"name" "string" "radius_scale"
+					"functionName" "string" "radius_scale"
+					"ease_in_and_out" "bool" "0"
+					"start_time" "float" "0"
+					"end_time" "float" "1"
+					"radius_start_scale" "float" "0"
+					"radius_end_scale" "float" "1"
+					"scale_bias" "float" "0.75"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				}
+			]
+			"renderers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "05ee0b6e-1bce-4e9b-8de0-a059225433c6"
+					"name" "string" "render_animated_sprites"
+					"functionName" "string" "render_animated_sprites"
+					"animation rate" "float" "0.1000000015"
+					"orientation_type" "int" "0"
+					"animation_fit_lifetime" "bool" "0"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				}
+			]
+			"initializers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "ea7d364e-2b53-4c3c-ad1c-447c93ca7671"
+					"name" "string" "position_within_box"
+					"functionName" "string" "position_within_box"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"min" "vector3" "-54 -54 -5"
+					"max" "vector3" "54 54 5"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "280ca5dc-d45e-476b-853b-bbb6c435e262"
+					"name" "string" "rotation_random"
+					"functionName" "string" "rotation_random"
+					"rotation_initial" "float" "0"
+					"rotation_offset_min" "float" "0"
+					"rotation_offset_max" "float" "360"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"rotation_random_exponent" "float" "1"
+				}
+			]
+			"emitters" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "2d3c904b-d523-4cd1-a84b-367821ad3ea0"
+					"name" "string" "emit_continuously"
+					"functionName" "string" "emit_continuously"
+					"emission_start_time" "float" "0"
+					"emission_rate" "float" "1000"
+					"emission_duration" "float" "0"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+				}
+			]
+			"forces" "element_array" 
+			[
+			]
+			"constraints" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "86435995-f27c-4318-88f7-9f1640183499"
+					"name" "string" "Constrain distance to control point"
+					"functionName" "string" "Constrain distance to control point"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"control point number" "int" "0"
+					"minimum distance" "float" "54"
+					"maximum distance" "float" "54"
+				}
+			]
+			"preventNameBasedLookup" "bool" "0"
+			"max_particles" "int" "1000"
+			"initial_particles" "int" "0"
+			"bounding_box_control_point" "int" "0"
+			"bounding_box_min" "vector3" "-10 -10 -10"
+			"bounding_box_max" "vector3" "10 10 10"
+			"radius" "float" "5"
+			"rotation" "float" "0"
+			"rotation_speed" "float" "0"
+			"sequence_number" "int" "0"
+		}
+	]
+}
+

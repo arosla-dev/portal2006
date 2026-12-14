@@ -1,0 +1,958 @@
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 23.71] CBaseGameStats::Event_MapChange to [testchmb_a_00]
+[GS 23.71] CBaseGameStats::Event_LevelInit [testchmb_a_00]
+[GS 23.86] CBaseGameStats::Event_PlayerConnected []
+[GS 32.48] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 75.29] CBaseGameStats::Event_SaveGame [testchmb_a_00]
+[GS 185.22] CBaseGameStats::Event_SaveGame [testchmb_a_00]
+[GS 225.65] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 292.66] CBaseGameStats::Event_SaveGame [testchmb_a_00]
+[GS 292.66] CBaseGameStats::Event_LevelShutdown [testchmb_a_00] 178.19 elapsed 178 total
+[GS 292.66] CBaseGameStats::Event_MapChange to [testchmb_a_01]
+[GS 292.66] CBaseGameStats::Event_LevelInit [testchmb_a_01]
+[GS 292.73] CBaseGameStats::Event_PlayerConnected []
+[GS 292.73] CBaseGameStats::Event_LoadGame [testchmb_a_01] from autosave
+[GS 293.77] CBaseGameStats::Event_SaveGame [testchmb_a_01]
+[GS 309.27] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 316.20] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 324.94] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 339.47] CBaseGameStats::Event_SaveGame [testchmb_a_01]
+[GS 357.47] CBaseGameStats::Event_SaveGame [testchmb_a_01]
+[GS 357.47] CBaseGameStats::Event_LevelShutdown [testchmb_a_01] 64.81 elapsed 242 total
+[GS 357.47] CBaseGameStats::Event_MapChange to [testchmb_a_02]
+[GS 357.47] CBaseGameStats::Event_LevelInit [testchmb_a_02]
+[GS 357.54] CBaseGameStats::Event_PlayerConnected []
+[GS 357.54] CBaseGameStats::Event_LoadGame [testchmb_a_02] from autosave
+[GS 358.54] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 365.23] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 375.18] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 381.09] CBaseGameStats::Event_PlayerDisconnected
+[GS 381.09] CBaseGameStats::Event_LevelShutdown [testchmb_a_02] 23.62 elapsed 265 total
+[GS 381.09] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 381.09] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 383.48] CBaseGameStats::Event_PlayerConnected []
+[GS 388.29] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 391.01] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 395.30] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 505.42] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 505.42] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 73.62 elapsed 338 total
+[GS 505.42] CBaseGameStats::Event_MapChange to [testchmb_a_09]
+[GS 505.42] CBaseGameStats::Event_LevelInit [testchmb_a_09]
+[GS 505.50] CBaseGameStats::Event_PlayerConnected []
+[GS 505.50] CBaseGameStats::Event_LoadGame [testchmb_a_09] from autosave
+[GS 506.48] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 515.13] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 515.42] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 548.39] CBaseGameStats::Event_PlayerDisconnected
+[GS 548.39] CBaseGameStats::Event_LevelShutdown [testchmb_a_09] 42.96 elapsed 380 total
+[GS 548.39] CBaseGameStats::Event_MapChange to [escape_00]
+[GS 548.39] CBaseGameStats::Event_LevelInit [escape_00]
+[GS 560.12] CBaseGameStats::Event_PlayerConnected []
+[GS 570.40] CBaseGameStats::Event_LevelShutdown [escape_00] 22.01 elapsed 402 total
+[GS 570.40] CBaseGameStats::Event_MapChange to [testchmb_a_15]
+[GS 570.40] CBaseGameStats::Event_LevelInit [testchmb_a_15]
+[GS 584.17] CBaseGameStats::Event_PlayerConnected []
+[GS 587.35] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 588.00] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 597.18] CBaseGameStats::Event_PlayerEnteredGodMode [] entered GOD mode
+[GS 663.61] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 694.35] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 721.81] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 731.58] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 744.77] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 754.02] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 763.84] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 776.10] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 796.04] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 804.75] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 814.14] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 831.46] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 831.46] CBaseGameStats::Event_LevelShutdown [testchmb_a_15] 220.05 elapsed 622 total
+[GS 831.46] CBaseGameStats::Event_MapChange to [escape_00]
+[GS 831.46] CBaseGameStats::Event_LevelInit [escape_00]
+[GS 831.53] CBaseGameStats::Event_PlayerConnected []
+[GS 831.53] CBaseGameStats::Event_LoadGame [escape_00] from autosave
+[GS 832.53] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 838.47] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 842.41] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 847.27] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 855.41] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 855.41] CBaseGameStats::Event_LevelShutdown [escape_00] 23.95 elapsed 645 total
+[GS 855.41] CBaseGameStats::Event_MapChange to [escape_01]
+[GS 855.41] CBaseGameStats::Event_LevelInit [escape_01]
+[GS 855.49] CBaseGameStats::Event_PlayerConnected []
+[GS 855.49] CBaseGameStats::Event_LoadGame [escape_01] from autosave
+[GS 856.48] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 856.99] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 874.84] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 925.80] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 934.58] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 940.73] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 940.73] CBaseGameStats::Event_LevelShutdown [escape_01] 74.17 elapsed 719 total
+[GS 940.73] CBaseGameStats::Event_MapChange to [escape_02]
+[GS 940.73] CBaseGameStats::Event_LevelInit [escape_02]
+[GS 940.81] CBaseGameStats::Event_PlayerConnected []
+[GS 940.81] CBaseGameStats::Event_LoadGame [escape_02] from autosave
+[GS 941.80] CBaseGameStats::Event_SaveGame [escape_02]
+[GS 949.90] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 952.58] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 953.85] CBaseGameStats::Event_SaveGame [escape_02]
+[GS 968.61] CBaseGameStats::Event_LevelShutdown [escape_02] 27.87 elapsed 746 total
+[GS 968.61] CBaseGameStats::Event_Shutdown [1th session]
+[GS 968.61] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 15.44] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 15.44] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 24.32] CBaseGameStats::Event_PlayerConnected []
+[GS 28.00] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 1855.71] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 605.65 elapsed 605 total
+[GS 1855.71] CBaseGameStats::Event_Shutdown [1th session]
+[GS 1855.71] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 76.60] CBaseGameStats::Event_Shutdown [1th session]
+[GS 76.60] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 13.62] CBaseGameStats::Event_MapChange to [testchmb_a_06]
+[GS 13.62] CBaseGameStats::Event_LevelInit [testchmb_a_06]
+[GS 13.72] CBaseGameStats::Event_PlayerConnected []
+[GS 16.64] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 27.77] CBaseGameStats::Event_LevelShutdown [testchmb_a_06] 14.15 elapsed 14 total
+[GS 27.77] CBaseGameStats::Event_MapChange to [testchmb_a_07]
+[GS 27.77] CBaseGameStats::Event_LevelInit [testchmb_a_07]
+[GS 31.11] CBaseGameStats::Event_PlayerConnected []
+[GS 39.36] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 43.60] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 60.27] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 65.03] CBaseGameStats::Event_LevelShutdown [testchmb_a_07] 37.26 elapsed 51 total
+[GS 65.03] CBaseGameStats::Event_LevelInit [testchmb_a_07]
+[GS 65.71] CBaseGameStats::Event_PlayerConnected []
+[GS 68.31] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 68.93] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 145.30] CBaseGameStats::Event_PlayerDisconnected
+[GS 145.30] CBaseGameStats::Event_LevelShutdown [testchmb_a_07] 35.50 elapsed 86 total
+[GS 145.30] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 145.30] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 146.21] CBaseGameStats::Event_PlayerConnected []
+[GS 150.04] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 150.14] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 151.17] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1079.90] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2391.85] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 2437.51] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 3404.26] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 1224.29 elapsed 1310 total
+[GS 3404.26] CBaseGameStats::Event_Shutdown [1th session]
+[GS 3404.26] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 28.72] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 28.72] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 28.85] CBaseGameStats::Event_PlayerConnected []
+[GS 32.28] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 34.11] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 52.35] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 108.49] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 79.77 elapsed 79 total
+[GS 108.49] CBaseGameStats::Event_Shutdown [1th session]
+[GS 108.49] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 66.98] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 66.98] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 76.52] CBaseGameStats::Event_PlayerConnected []
+[GS 87.54] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 99.11] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 109.98] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 339.82] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 442.76] CBaseGameStats::Event_PlayerDisconnected
+[GS 442.76] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 229.12 elapsed 229 total
+[GS 442.76] CBaseGameStats::Event_MapChange to [testchmb_a_11]
+[GS 442.76] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 446.95] CBaseGameStats::Event_PlayerConnected []
+[GS 450.33] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 466.73] CBaseGameStats::Event_PlayerDisconnected
+[GS 466.73] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 23.97 elapsed 252 total
+[GS 466.73] CBaseGameStats::Event_MapChange to [testchmb_a_09]
+[GS 466.73] CBaseGameStats::Event_LevelInit [testchmb_a_09]
+[GS 468.55] CBaseGameStats::Event_PlayerConnected []
+[GS 473.22] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 475.73] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 574.67] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 667.19] CBaseGameStats::Event_LevelShutdown [testchmb_a_09] 200.46 elapsed 452 total
+[GS 667.19] CBaseGameStats::Event_MapChange to [testchmb_a_07]
+[GS 667.19] CBaseGameStats::Event_LevelInit [testchmb_a_07]
+[GS 672.35] CBaseGameStats::Event_PlayerConnected []
+[GS 675.76] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 676.79] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 716.89] CBaseGameStats::Event_PlayerDisconnected
+[GS 716.89] CBaseGameStats::Event_LevelShutdown [testchmb_a_07] 49.71 elapsed 501 total
+[GS 716.89] CBaseGameStats::Event_MapChange to [testchmb_a_10]
+[GS 716.89] CBaseGameStats::Event_LevelInit [testchmb_a_10]
+[GS 718.54] CBaseGameStats::Event_PlayerConnected []
+[GS 722.07] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 767.31] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 985.65] CBaseGameStats::Event_LevelShutdown [testchmb_a_10] 268.76 elapsed 769 total
+[GS 985.65] CBaseGameStats::Event_Shutdown [1th session]
+[GS 985.65] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 24.33] CBaseGameStats::Event_MapChange to [testchmb_a_10]
+[GS 24.33] CBaseGameStats::Event_LevelInit [testchmb_a_10]
+[GS 24.46] CBaseGameStats::Event_PlayerConnected []
+[GS 28.30] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 30.47] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 60.54] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 64.93] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 73.70] CBaseGameStats::Event_PlayerDisconnected
+[GS 73.70] CBaseGameStats::Event_LevelShutdown [testchmb_a_10] 36.05 elapsed 36 total
+[GS 73.70] CBaseGameStats::Event_MapChange to [testchmb_a_13]
+[GS 73.70] CBaseGameStats::Event_LevelInit [testchmb_a_13]
+[GS 76.64] CBaseGameStats::Event_PlayerConnected []
+[GS 79.73] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 82.42] CBaseGameStats::Event_PlayerDisconnected
+[GS 82.42] CBaseGameStats::Event_LevelShutdown [testchmb_a_13] 8.72 elapsed 44 total
+[GS 82.42] CBaseGameStats::Event_MapChange to [testchmb_a_14]
+[GS 82.42] CBaseGameStats::Event_LevelInit [testchmb_a_14]
+[GS 85.36] CBaseGameStats::Event_PlayerConnected []
+[GS 88.50] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 93.71] CBaseGameStats::Event_PlayerDisconnected
+[GS 93.71] CBaseGameStats::Event_LevelShutdown [testchmb_a_14] 11.29 elapsed 55 total
+[GS 93.71] CBaseGameStats::Event_LevelInit [testchmb_a_14]
+[GS 94.37] CBaseGameStats::Event_PlayerConnected []
+[GS 96.15] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 107.38] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 115.24] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 115.24] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 117.35] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 120.16] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 120.95] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 120.95] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 173.58] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 191.72] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 194.44] CBaseGameStats::Event_PreSaveGameLoaded [autosave] in-game
+[GS 194.44] CBaseGameStats::Event_PlayerDisconnected
+[GS 194.44] CBaseGameStats::Event_LevelShutdown [testchmb_a_14] 90.45 elapsed 145 total
+[GS 194.44] CBaseGameStats::Event_LevelInit [testchmb_a_14]
+[GS 195.19] CBaseGameStats::Event_PlayerConnected []
+[GS 195.19] CBaseGameStats::Event_LoadGame [testchmb_a_14] from autosave
+[GS 245.72] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 798.79] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 807.90] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 812.55] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 836.87] CBaseGameStats::Event_PlayerDisconnected
+[GS 836.87] CBaseGameStats::Event_LevelShutdown [testchmb_a_14] 233.67 elapsed 378 total
+[GS 836.87] CBaseGameStats::Event_MapChange to [testchmb_a_11]
+[GS 836.87] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 839.44] CBaseGameStats::Event_PlayerConnected []
+[GS 843.06] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 848.27] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 933.14] CBaseGameStats::Event_PlayerEnteredGodMode [] entered GOD mode
+[GS 1153.78] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1155.36] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1176.25] CBaseGameStats::Event_PlayerDisconnected
+[GS 1176.25] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 224.17 elapsed 602 total
+[GS 1176.25] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 1176.97] CBaseGameStats::Event_PlayerConnected []
+[GS 1180.57] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1375.20] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1406.73] CBaseGameStats::Event_PlayerDisconnected
+[GS 1406.73] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 186.59 elapsed 788 total
+[GS 1406.73] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 1407.47] CBaseGameStats::Event_PlayerConnected []
+[GS 1413.19] CBaseGameStats::Event_PlayerEnteredGodMode [] entered GOD mode
+[GS 1414.94] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1507.63] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1583.13] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 3235.10] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 3275.96] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 3308.96] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 3323.08] CBaseGameStats::Event_PlayerDisconnected
+[GS 3323.08] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 353.32 elapsed 1141 total
+[GS 3323.08] CBaseGameStats::Event_MapChange to [testchmb_a_14]
+[GS 3323.08] CBaseGameStats::Event_LevelInit [testchmb_a_14]
+[GS 3324.76] CBaseGameStats::Event_PlayerConnected []
+[GS 3326.39] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 4009.77] CBaseGameStats::Event_PlayerDisconnected
+[GS 4009.77] CBaseGameStats::Event_LevelShutdown [testchmb_a_14] 182.46 elapsed 1323 total
+[GS 4009.77] CBaseGameStats::Event_MapChange to [testchmb_a_10]
+[GS 4009.77] CBaseGameStats::Event_LevelInit [testchmb_a_10]
+[GS 4011.05] CBaseGameStats::Event_PlayerConnected []
+[GS 4016.66] CBaseGameStats::Event_PlayerDisconnected
+[GS 4016.66] CBaseGameStats::Event_LevelShutdown [testchmb_a_10] 6.89 elapsed 1329 total
+[GS 4016.66] CBaseGameStats::Event_MapChange to [testchmb_a_11]
+[GS 4016.66] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 4018.17] CBaseGameStats::Event_PlayerConnected []
+[GS 4023.59] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 4056.49] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 6478.14] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 620.63 elapsed 1949 total
+[GS 6478.14] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 6478.14] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 6481.40] CBaseGameStats::Event_PlayerConnected []
+[GS 6487.94] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 7173.76] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 459.29 elapsed 2408 total
+[GS 7173.76] CBaseGameStats::Event_MapChange to [testchmb_a_11]
+[GS 7173.76] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 7175.43] CBaseGameStats::Event_PlayerConnected []
+[GS 7178.26] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 7186.27] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 12.51 elapsed 2420 total
+[GS 7186.27] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 7186.88] CBaseGameStats::Event_PlayerConnected []
+[GS 7188.51] CBaseGameStats::Event_PlayerEnteredGodMode [] entered GOD mode
+[GS 7189.80] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 7217.58] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 7224.81] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 7865.32] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 673.14 elapsed 3093 total
+[GS 7865.32] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 7865.32] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 7866.70] CBaseGameStats::Event_PlayerConnected []
+[GS 7873.35] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 7874.27] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 7890.87] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 7901.54] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 8028.70] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 8316.37] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 8374.54] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 236.07 elapsed 3329 total
+[GS 8374.54] CBaseGameStats::Event_MapChange to [testchmb_a_06]
+[GS 8374.54] CBaseGameStats::Event_LevelInit [testchmb_a_06]
+[GS 8376.80] CBaseGameStats::Event_PlayerConnected []
+[GS 8382.47] CBaseGameStats::Event_LevelShutdown [testchmb_a_06] 7.93 elapsed 3336 total
+[GS 8382.47] CBaseGameStats::Event_MapChange to [testchmb_a_07]
+[GS 8382.47] CBaseGameStats::Event_LevelInit [testchmb_a_07]
+[GS 8385.80] CBaseGameStats::Event_PlayerConnected []
+[GS 8388.34] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 8389.04] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 8736.38] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 8878.70] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 16441.70] CBaseGameStats::Event_LevelShutdown [testchmb_a_07] 7719.24 elapsed 11055 total
+[GS 16441.70] CBaseGameStats::Event_Shutdown [1th session]
+[GS 16441.70] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 19.93] CBaseGameStats::Event_MapChange to [cath]
+[GS 19.93] CBaseGameStats::Event_LevelInit [cath]
+[GS 31.21] CBaseGameStats::Event_PlayerConnected []
+[GS 34.63] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 52.89] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 643.04] CBaseGameStats::Event_LevelShutdown [cath] 357.38 elapsed 357 total
+[GS 643.04] CBaseGameStats::Event_LevelInit [cath]
+[GS 644.07] CBaseGameStats::Event_PlayerConnected []
+[GS 647.43] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1982.79] CBaseGameStats::Event_LevelShutdown [cath] 1339.75 elapsed 1696 total
+[GS 1982.79] CBaseGameStats::Event_LevelInit [cath]
+[GS 1983.50] CBaseGameStats::Event_PlayerConnected []
+[GS 2440.06] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2679.38] CBaseGameStats::Event_PlayerDisconnected
+[GS 2679.38] CBaseGameStats::Event_LevelShutdown [cath] 284.52 elapsed 1980 total
+[GS 2679.38] CBaseGameStats::Event_LevelInit [cath]
+[GS 2680.11] CBaseGameStats::Event_PlayerConnected []
+[GS 6981.62] CBaseGameStats::Event_LevelShutdown [cath] 4302.25 elapsed 6282 total
+[GS 6981.62] CBaseGameStats::Event_LevelInit [cath]
+[GS 6982.37] CBaseGameStats::Event_PlayerConnected []
+[GS 6987.37] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 13908.76] CBaseGameStats::Event_LevelShutdown [cath] 6923.01 elapsed 13205 total
+[GS 13908.76] CBaseGameStats::Event_LevelInit [cath]
+[GS 13909.47] CBaseGameStats::Event_PlayerConnected []
+[GS 13919.65] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 14043.21] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 14064.70] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 14153.97] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 15697.93] CBaseGameStats::Event_LevelShutdown [cath] 1646.17 elapsed 14851 total
+[GS 15697.93] CBaseGameStats::Event_LevelInit [cath]
+[GS 15698.63] CBaseGameStats::Event_PlayerConnected []
+[GS 15704.98] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 15973.10] CBaseGameStats::Event_LevelShutdown [cath] 269.85 elapsed 15120 total
+[GS 15973.10] CBaseGameStats::Event_LevelInit [cath]
+[GS 15973.82] CBaseGameStats::Event_PlayerConnected []
+[GS 15978.14] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 48571.55] CBaseGameStats::Event_LevelShutdown [cath] 32598.45 elapsed 47718 total
+[GS 48571.55] CBaseGameStats::Event_Shutdown [1th session]
+[GS 48571.55] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 15.33] CBaseGameStats::Event_MapChange to [cath]
+[GS 15.33] CBaseGameStats::Event_LevelInit [cath]
+[GS 22.38] CBaseGameStats::Event_PlayerConnected []
+[GS 568.06] CBaseGameStats::Event_LevelShutdown [cath] 548.11 elapsed 548 total
+[GS 568.06] CBaseGameStats::Event_Shutdown [1th session]
+[GS 568.06] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 11.86] CBaseGameStats::Event_MapChange to [cath]
+[GS 11.86] CBaseGameStats::Event_LevelInit [cath]
+[GS 18.98] CBaseGameStats::Event_PlayerConnected []
+[GS 22.68] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 754.38] CBaseGameStats::Event_LevelShutdown [cath] 738.77 elapsed 738 total
+[GS 754.38] CBaseGameStats::Event_Shutdown [1th session]
+[GS 754.38] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 11.41] CBaseGameStats::Event_MapChange to [cath]
+[GS 11.41] CBaseGameStats::Event_LevelInit [cath]
+[GS 18.56] CBaseGameStats::Event_PlayerConnected []
+[GS 140.61] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 202.25] CBaseGameStats::Event_LevelShutdown [cath] 84.96 elapsed 84 total
+[GS 202.25] CBaseGameStats::Event_LevelInit [cath]
+[GS 202.92] CBaseGameStats::Event_PlayerConnected []
+[GS 208.71] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 899.59] CBaseGameStats::Event_LevelShutdown [cath] 577.08 elapsed 661 total
+[GS 899.59] CBaseGameStats::Event_LevelInit [cath]
+[GS 900.27] CBaseGameStats::Event_PlayerConnected []
+[GS 967.34] CBaseGameStats::Event_LevelShutdown [cath] 67.75 elapsed 728 total
+[GS 967.34] CBaseGameStats::Event_LevelInit [cath]
+[GS 967.89] CBaseGameStats::Event_PlayerConnected []
+[GS 972.86] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1054.68] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 1241.18] CBaseGameStats::Event_PlayerDisconnected
+[GS 1241.18] CBaseGameStats::Event_LevelShutdown [cath] 273.84 elapsed 1001 total
+[GS 1241.18] CBaseGameStats::Event_LevelInit [cath]
+[GS 1241.90] CBaseGameStats::Event_PlayerConnected []
+[GS 1251.14] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 4382.73] CBaseGameStats::Event_LevelShutdown [cath] 3141.55 elapsed 4142 total
+[GS 4382.73] CBaseGameStats::Event_Shutdown [1th session]
+[GS 4382.73] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 27.58] CBaseGameStats::Event_MapChange to [escape_00]
+[GS 27.58] CBaseGameStats::Event_LevelInit [escape_00]
+[GS 27.71] CBaseGameStats::Event_PlayerConnected []
+[GS 38.46] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 46.09] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 51.24] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 120.55] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 127.87] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 127.87] CBaseGameStats::Event_LevelShutdown [escape_00] 80.02 elapsed 80 total
+[GS 127.87] CBaseGameStats::Event_MapChange to [escape_01]
+[GS 127.87] CBaseGameStats::Event_LevelInit [escape_01]
+[GS 127.94] CBaseGameStats::Event_PlayerConnected []
+[GS 127.94] CBaseGameStats::Event_LoadGame [escape_01] from autosave
+[GS 128.93] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 129.40] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 131.09] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 140.69] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 140.96] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 158.22] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 167.46] CBaseGameStats::Event_LevelShutdown [escape_01] 35.18 elapsed 115 total
+[GS 167.46] CBaseGameStats::Event_MapChange to [testchmb_a_15]
+[GS 167.46] CBaseGameStats::Event_LevelInit [testchmb_a_15]
+[GS 178.39] CBaseGameStats::Event_PlayerConnected []
+[GS 187.07] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 198.77] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 211.62] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 217.71] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 232.39] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 239.03] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 246.53] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 305.72] CBaseGameStats::Event_LevelShutdown [testchmb_a_15] 126.96 elapsed 241 total
+[GS 305.72] CBaseGameStats::Event_Shutdown [1th session]
+[GS 305.72] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 24.42] CBaseGameStats::Event_MapChange to [testchmb_a_15]
+[GS 24.42] CBaseGameStats::Event_LevelInit [testchmb_a_15]
+[GS 35.42] CBaseGameStats::Event_PlayerConnected []
+[GS 38.01] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 39.20] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 4398.08] CBaseGameStats::Event_LevelShutdown [testchmb_a_15] 4223.23 elapsed 4223 total
+[GS 4398.08] CBaseGameStats::Event_Shutdown [1th session]
+[GS 4398.08] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 35.74] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 35.74] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 59.29] CBaseGameStats::Event_PlayerConnected []
+[GS 62.89] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 64.50] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 82.77] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 223.80] CBaseGameStats::Event_PlayerDisconnected
+[GS 223.80] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 188.06 elapsed 188 total
+[GS 223.80] CBaseGameStats::Event_MapChange to [testchmb_a_15]
+[GS 223.80] CBaseGameStats::Event_LevelInit [testchmb_a_15]
+[GS 236.03] CBaseGameStats::Event_PlayerConnected []
+[GS 240.26] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 249.45] CBaseGameStats::Event_PlayerDisconnected
+[GS 249.45] CBaseGameStats::Event_LevelShutdown [testchmb_a_15] 25.65 elapsed 213 total
+[GS 249.45] CBaseGameStats::Event_MapChange to [testchmb_a_11]
+[GS 249.45] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 252.56] CBaseGameStats::Event_PlayerConnected []
+[GS 255.67] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 278.39] CBaseGameStats::Event_PlayerEnteredGodMode [] entered GOD mode
+[GS 360.83] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 374.77] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 417.19] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 419.21] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 443.34] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 443.34] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 192.06 elapsed 405 total
+[GS 443.34] CBaseGameStats::Event_MapChange to [testchmb_a_13]
+[GS 443.34] CBaseGameStats::Event_LevelInit [testchmb_a_13]
+[GS 443.41] CBaseGameStats::Event_PlayerConnected []
+[GS 443.41] CBaseGameStats::Event_LoadGame [testchmb_a_13] from autosave
+[GS 444.39] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 452.99] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 482.14] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 492.74] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 504.62] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 516.85] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 561.25] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 597.32] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 655.66] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 655.66] CBaseGameStats::Event_LevelShutdown [testchmb_a_13] 212.33 elapsed 617 total
+[GS 655.66] CBaseGameStats::Event_MapChange to [testchmb_a_14]
+[GS 655.66] CBaseGameStats::Event_LevelInit [testchmb_a_14]
+[GS 655.74] CBaseGameStats::Event_PlayerConnected []
+[GS 655.74] CBaseGameStats::Event_LoadGame [testchmb_a_14] from autosave
+[GS 656.73] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 663.42] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 674.63] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 704.37] CBaseGameStats::Event_LevelShutdown [testchmb_a_14] 45.20 elapsed 662 total
+[GS 704.37] CBaseGameStats::Event_Shutdown [1th session]
+[GS 704.37] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 30.90] CBaseGameStats::Event_MapChange to [testchmb_a_00]
+[GS 30.90] CBaseGameStats::Event_LevelInit [testchmb_a_00]
+[GS 31.02] CBaseGameStats::Event_PlayerConnected []
+[GS 125.54] CBaseGameStats::Event_SaveGame [testchmb_a_00]
+[GS 172.25] CBaseGameStats::Event_SaveGame [testchmb_a_00]
+[GS 251.25] CBaseGameStats::Event_SaveGame [testchmb_a_00]
+[GS 251.25] CBaseGameStats::Event_LevelShutdown [testchmb_a_00] 206.86 elapsed 206 total
+[GS 251.25] CBaseGameStats::Event_MapChange to [testchmb_a_01]
+[GS 251.25] CBaseGameStats::Event_LevelInit [testchmb_a_01]
+[GS 251.33] CBaseGameStats::Event_PlayerConnected []
+[GS 251.33] CBaseGameStats::Event_LoadGame [testchmb_a_01] from autosave
+[GS 252.32] CBaseGameStats::Event_SaveGame [testchmb_a_01]
+[GS 397.30] CBaseGameStats::Event_SaveGame [testchmb_a_01]
+[GS 461.60] CBaseGameStats::Event_SaveGame [testchmb_a_01]
+[GS 461.60] CBaseGameStats::Event_LevelShutdown [testchmb_a_01] 210.35 elapsed 416 total
+[GS 461.60] CBaseGameStats::Event_MapChange to [testchmb_a_02]
+[GS 461.60] CBaseGameStats::Event_LevelInit [testchmb_a_02]
+[GS 461.68] CBaseGameStats::Event_PlayerConnected []
+[GS 461.68] CBaseGameStats::Event_LoadGame [testchmb_a_02] from autosave
+[GS 462.67] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 470.25] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 528.73] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 598.44] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 598.44] CBaseGameStats::Event_LevelShutdown [testchmb_a_02] 136.83 elapsed 552 total
+[GS 598.44] CBaseGameStats::Event_MapChange to [testchmb_a_03]
+[GS 598.44] CBaseGameStats::Event_LevelInit [testchmb_a_03]
+[GS 598.51] CBaseGameStats::Event_PlayerConnected []
+[GS 598.51] CBaseGameStats::Event_LoadGame [testchmb_a_03] from autosave
+[GS 599.50] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 607.09] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 661.67] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 676.01] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 746.08] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 746.08] CBaseGameStats::Event_LevelShutdown [testchmb_a_03] 147.65 elapsed 699 total
+[GS 746.08] CBaseGameStats::Event_MapChange to [testchmb_a_04]
+[GS 746.08] CBaseGameStats::Event_LevelInit [testchmb_a_04]
+[GS 746.16] CBaseGameStats::Event_PlayerConnected []
+[GS 746.16] CBaseGameStats::Event_LoadGame [testchmb_a_04] from autosave
+[GS 747.15] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 756.52] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 815.67] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 866.58] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 866.58] CBaseGameStats::Event_LevelShutdown [testchmb_a_04] 120.50 elapsed 819 total
+[GS 866.58] CBaseGameStats::Event_MapChange to [testchmb_a_05]
+[GS 866.58] CBaseGameStats::Event_LevelInit [testchmb_a_05]
+[GS 866.66] CBaseGameStats::Event_PlayerConnected []
+[GS 866.66] CBaseGameStats::Event_LoadGame [testchmb_a_05] from autosave
+[GS 867.65] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 875.21] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 923.52] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 923.52] CBaseGameStats::Event_LevelShutdown [testchmb_a_05] 56.94 elapsed 875 total
+[GS 923.52] CBaseGameStats::Event_MapChange to [testchmb_a_06]
+[GS 923.52] CBaseGameStats::Event_LevelInit [testchmb_a_06]
+[GS 923.60] CBaseGameStats::Event_PlayerConnected []
+[GS 923.60] CBaseGameStats::Event_LoadGame [testchmb_a_06] from autosave
+[GS 924.59] CBaseGameStats::Event_SaveGame [testchmb_a_06]
+[GS 1038.35] CBaseGameStats::Event_LevelShutdown [testchmb_a_06] 114.83 elapsed 989 total
+[GS 1038.35] CBaseGameStats::Event_Shutdown [1th session]
+[GS 1038.35] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 49.90] CBaseGameStats::Event_Shutdown [1th session]
+[GS 49.90] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 7.47] CBaseGameStats::Event_MapChange to [testchmb_a_09]
+[GS 7.47] CBaseGameStats::Event_LevelInit [testchmb_a_09]
+[GS 9.93] CBaseGameStats::Event_PlayerConnected []
+[GS 25.81] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 263.47] CBaseGameStats::Event_LevelShutdown [testchmb_a_09] 204.94 elapsed 204 total
+[GS 263.47] CBaseGameStats::Event_Shutdown [1th session]
+[GS 263.47] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 16.53] CBaseGameStats::Event_MapChange to [background1]
+[GS 16.53] CBaseGameStats::Event_LevelInit [background1]
+[GS 16.83] CBaseGameStats::Event_PlayerConnected []
+[GS 40.79] CBaseGameStats::Event_LevelShutdown [background1] 24.26 elapsed 24 total
+[GS 40.79] CBaseGameStats::Event_MapChange to [testchmb_a_02]
+[GS 40.79] CBaseGameStats::Event_LevelInit [testchmb_a_02]
+[GS 42.88] CBaseGameStats::Event_PlayerConnected []
+[GS 44.95] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 90.82] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 131.34] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 131.34] CBaseGameStats::Event_LevelShutdown [testchmb_a_02] 79.56 elapsed 103 total
+[GS 131.34] CBaseGameStats::Event_MapChange to [testchmb_a_03]
+[GS 131.34] CBaseGameStats::Event_LevelInit [testchmb_a_03]
+[GS 131.41] CBaseGameStats::Event_PlayerConnected []
+[GS 131.41] CBaseGameStats::Event_LoadGame [testchmb_a_03] from autosave
+[GS 132.40] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 139.46] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 192.35] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 201.03] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 219.62] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 219.62] CBaseGameStats::Event_LevelShutdown [testchmb_a_03] 82.55 elapsed 185 total
+[GS 219.62] CBaseGameStats::Event_MapChange to [testchmb_a_04]
+[GS 219.62] CBaseGameStats::Event_LevelInit [testchmb_a_04]
+[GS 219.69] CBaseGameStats::Event_PlayerConnected []
+[GS 219.69] CBaseGameStats::Event_LoadGame [testchmb_a_04] from autosave
+[GS 220.68] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 273.09] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 345.58] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 377.48] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 377.48] CBaseGameStats::Event_LevelShutdown [testchmb_a_04] 72.42 elapsed 257 total
+[GS 377.48] CBaseGameStats::Event_MapChange to [testchmb_a_05]
+[GS 377.48] CBaseGameStats::Event_LevelInit [testchmb_a_05]
+[GS 377.55] CBaseGameStats::Event_PlayerConnected []
+[GS 377.55] CBaseGameStats::Event_LoadGame [testchmb_a_05] from autosave
+[GS 386.58] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 393.05] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 505.75] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 505.75] CBaseGameStats::Event_LevelShutdown [testchmb_a_05] 108.93 elapsed 365 total
+[GS 505.75] CBaseGameStats::Event_Shutdown [1th session]
+[GS 505.75] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 18.32] CBaseGameStats::Event_MapChange to [background1]
+[GS 18.32] CBaseGameStats::Event_LevelInit [background1]
+[GS 19.03] CBaseGameStats::Event_PlayerConnected []
+[GS 118.16] CBaseGameStats::Event_PreSaveGameLoaded [half-life-001.sav] in-game
+[GS 118.16] CBaseGameStats::Event_LevelShutdown [background1] 99.84 elapsed 99 total
+[GS 118.16] CBaseGameStats::Event_MapChange to [testchmb_a_05]
+[GS 118.16] CBaseGameStats::Event_LevelInit [testchmb_a_05]
+[GS 120.70] CBaseGameStats::Event_PlayerConnected []
+[GS 120.70] CBaseGameStats::Event_LoadGame [testchmb_a_05] from half-life-001.sav
+[GS 129.62] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 129.62] CBaseGameStats::Event_LevelShutdown [testchmb_a_05] 11.47 elapsed 110 total
+[GS 129.62] CBaseGameStats::Event_MapChange to [testchmb_a_06]
+[GS 129.62] CBaseGameStats::Event_LevelInit [testchmb_a_06]
+[GS 129.70] CBaseGameStats::Event_PlayerConnected []
+[GS 129.70] CBaseGameStats::Event_LoadGame [testchmb_a_06] from half-life-001.sav
+[GS 130.69] CBaseGameStats::Event_SaveGame [testchmb_a_06]
+[GS 236.75] CBaseGameStats::Event_SaveGame [testchmb_a_06]
+[GS 236.75] CBaseGameStats::Event_LevelShutdown [testchmb_a_06] 72.74 elapsed 182 total
+[GS 236.75] CBaseGameStats::Event_MapChange to [testchmb_a_07]
+[GS 236.75] CBaseGameStats::Event_LevelInit [testchmb_a_07]
+[GS 236.83] CBaseGameStats::Event_PlayerConnected []
+[GS 236.83] CBaseGameStats::Event_LoadGame [testchmb_a_07] from autosave
+[GS 237.81] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 244.37] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 264.67] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 280.66] CBaseGameStats::Event_PreSaveGameLoaded [autosave] in-game
+[GS 280.66] CBaseGameStats::Event_LevelShutdown [testchmb_a_07] 43.91 elapsed 225 total
+[GS 280.66] CBaseGameStats::Event_LevelInit [testchmb_a_07]
+[GS 281.20] CBaseGameStats::Event_PlayerConnected []
+[GS 281.20] CBaseGameStats::Event_LoadGame [testchmb_a_07] from autosave
+[GS 291.31] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 295.34] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 317.17] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 343.76] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 359.00] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 392.82] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 392.82] CBaseGameStats::Event_LevelShutdown [testchmb_a_07] 107.42 elapsed 332 total
+[GS 392.82] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 392.82] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 392.90] CBaseGameStats::Event_PlayerConnected []
+[GS 392.90] CBaseGameStats::Event_LoadGame [testchmb_a_08] from autosave
+[GS 393.97] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 456.84] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 489.11] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 534.41] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 534.41] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 119.00 elapsed 451 total
+[GS 534.41] CBaseGameStats::Event_MapChange to [testchmb_a_09]
+[GS 534.41] CBaseGameStats::Event_LevelInit [testchmb_a_09]
+[GS 534.48] CBaseGameStats::Event_PlayerConnected []
+[GS 534.48] CBaseGameStats::Event_LoadGame [testchmb_a_09] from autosave
+[GS 535.50] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 550.52] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 571.65] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 643.83] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 784.93] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 784.93] CBaseGameStats::Event_LevelShutdown [testchmb_a_09] 93.92 elapsed 544 total
+[GS 784.93] CBaseGameStats::Event_MapChange to [testchmb_a_10]
+[GS 784.93] CBaseGameStats::Event_LevelInit [testchmb_a_10]
+[GS 785.01] CBaseGameStats::Event_PlayerConnected []
+[GS 785.01] CBaseGameStats::Event_LoadGame [testchmb_a_10] from autosave
+[GS 786.00] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 898.00] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1178.87] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1181.17] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1236.18] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1240.91] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1253.09] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1269.12] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1334.55] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 1334.55] CBaseGameStats::Event_LevelShutdown [testchmb_a_10] 136.24 elapsed 680 total
+[GS 1334.55] CBaseGameStats::Event_MapChange to [testchmb_a_11]
+[GS 1334.55] CBaseGameStats::Event_LevelInit [testchmb_a_11]
+[GS 1334.63] CBaseGameStats::Event_PlayerConnected []
+[GS 1334.63] CBaseGameStats::Event_LoadGame [testchmb_a_11] from autosave
+[GS 1335.65] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 1385.62] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 1398.30] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 1425.59] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 1455.95] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 1457.37] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 1476.92] CBaseGameStats::Event_SaveGame [testchmb_a_11]
+[GS 1476.92] CBaseGameStats::Event_LevelShutdown [testchmb_a_11] 142.36 elapsed 822 total
+[GS 1476.92] CBaseGameStats::Event_MapChange to [testchmb_a_13]
+[GS 1476.92] CBaseGameStats::Event_LevelInit [testchmb_a_13]
+[GS 1476.99] CBaseGameStats::Event_PlayerConnected []
+[GS 1476.99] CBaseGameStats::Event_LoadGame [testchmb_a_13] from autosave
+[GS 1477.97] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1484.70] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1500.51] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1509.60] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1610.45] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1683.99] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1760.76] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1794.69] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1829.40] CBaseGameStats::Event_SaveGame [testchmb_a_13]
+[GS 1829.40] CBaseGameStats::Event_LevelShutdown [testchmb_a_13] 169.41 elapsed 991 total
+[GS 1829.40] CBaseGameStats::Event_MapChange to [testchmb_a_14]
+[GS 1829.40] CBaseGameStats::Event_LevelInit [testchmb_a_14]
+[GS 1829.47] CBaseGameStats::Event_PlayerConnected []
+[GS 1829.47] CBaseGameStats::Event_LoadGame [testchmb_a_14] from autosave
+[GS 1830.46] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1837.00] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1860.08] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1869.62] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1885.60] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1885.60] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1904.27] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1909.41] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1916.44] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1916.44] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 1992.15] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 2030.52] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 2035.86] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 2057.72] CBaseGameStats::Event_SaveGame [testchmb_a_14]
+[GS 2057.72] CBaseGameStats::Event_LevelShutdown [testchmb_a_14] 175.66 elapsed 1166 total
+[GS 2057.72] CBaseGameStats::Event_MapChange to [testchmb_a_15]
+[GS 2057.72] CBaseGameStats::Event_LevelInit [testchmb_a_15]
+[GS 2057.79] CBaseGameStats::Event_PlayerConnected []
+[GS 2057.79] CBaseGameStats::Event_LoadGame [testchmb_a_15] from autosave
+[GS 2058.80] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2065.62] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2074.10] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2090.60] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2101.27] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2126.43] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2154.63] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2183.95] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2192.45] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2215.84] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2219.99] CBaseGameStats::Event_PreSaveGameLoaded [quick] in-game
+[GS 2219.99] CBaseGameStats::Event_PlayerDisconnected
+[GS 2219.99] CBaseGameStats::Event_LevelShutdown [testchmb_a_15] 157.36 elapsed 1323 total
+[GS 2219.99] CBaseGameStats::Event_LevelInit [testchmb_a_15]
+[GS 2220.45] CBaseGameStats::Event_PlayerConnected []
+[GS 2220.45] CBaseGameStats::Event_LoadGame [testchmb_a_15] from quick
+[GS 2227.24] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2255.24] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2310.82] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2330.64] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2371.41] CBaseGameStats::Event_SaveGame [testchmb_a_15]
+[GS 2371.41] CBaseGameStats::Event_LevelShutdown [testchmb_a_15] 151.42 elapsed 1474 total
+[GS 2371.41] CBaseGameStats::Event_MapChange to [escape_00]
+[GS 2371.41] CBaseGameStats::Event_LevelInit [escape_00]
+[GS 2371.48] CBaseGameStats::Event_PlayerConnected []
+[GS 2371.48] CBaseGameStats::Event_LoadGame [escape_00] from autosave
+[GS 2372.49] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 2420.31] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 2448.08] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 2460.13] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 2484.54] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 2493.13] CBaseGameStats::Event_SaveGame [escape_00]
+[GS 2493.13] CBaseGameStats::Event_LevelShutdown [escape_00] 121.73 elapsed 1595 total
+[GS 2493.13] CBaseGameStats::Event_MapChange to [escape_01]
+[GS 2493.13] CBaseGameStats::Event_LevelInit [escape_01]
+[GS 2493.21] CBaseGameStats::Event_PlayerConnected []
+[GS 2493.21] CBaseGameStats::Event_LoadGame [escape_01] from autosave
+[GS 2494.22] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 2494.62] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 2555.52] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2555.53] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 2568.07] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2570.25] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2574.55] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2585.21] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2593.05] CBaseGameStats::Event_SaveGame [escape_01]
+[GS 2593.05] CBaseGameStats::Event_LevelShutdown [escape_01] 98.02 elapsed 1693 total
+[GS 2593.05] CBaseGameStats::Event_MapChange to [escape_02]
+[GS 2593.05] CBaseGameStats::Event_LevelInit [escape_02]
+[GS 2593.13] CBaseGameStats::Event_PlayerConnected []
+[GS 2593.13] CBaseGameStats::Event_LoadGame [escape_02] from autosave
+[GS 2594.14] CBaseGameStats::Event_SaveGame [escape_02]
+[GS 2603.71] CBaseGameStats::Event_SaveGame [escape_02]
+[GS 2618.12] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2829.13] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2835.97] CBaseGameStats::Event_PlayerEnteredNoClip [] entered NOCLIPe
+[GS 2853.71] CBaseGameStats::Event_LevelShutdown [escape_02] 62.54 elapsed 1755 total
+[GS 2853.71] CBaseGameStats::Event_Shutdown [1th session]
+[GS 2853.71] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 13.82] CBaseGameStats::Event_MapChange to [background1]
+[GS 13.82] CBaseGameStats::Event_LevelInit [background1]
+[GS 14.02] CBaseGameStats::Event_PlayerConnected []
+[GS 39.67] CBaseGameStats::Event_LevelShutdown [background1] 25.86 elapsed 25 total
+[GS 39.67] CBaseGameStats::Event_MapChange to [hammer_test]
+[GS 39.67] CBaseGameStats::Event_LevelInit [hammer_test]
+[GS 40.09] CBaseGameStats::Event_PlayerConnected []
+[GS 70.00] CBaseGameStats::Event_LevelShutdown [hammer_test] 30.32 elapsed 55 total
+[GS 70.00] CBaseGameStats::Event_LevelInit [hammer_test]
+[GS 70.38] CBaseGameStats::Event_PlayerConnected []
+[GS 306.38] CBaseGameStats::Event_LevelShutdown [hammer_test] 88.69 elapsed 143 total
+[GS 306.38] CBaseGameStats::Event_MapChange to [testchmb_a_02]
+[GS 306.38] CBaseGameStats::Event_LevelInit [testchmb_a_02]
+[GS 307.26] CBaseGameStats::Event_PlayerConnected []
+[GS 309.28] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 377.69] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 418.17] CBaseGameStats::Event_SaveGame [testchmb_a_02]
+[GS 418.17] CBaseGameStats::Event_LevelShutdown [testchmb_a_02] 96.96 elapsed 239 total
+[GS 418.17] CBaseGameStats::Event_MapChange to [testchmb_a_03]
+[GS 418.17] CBaseGameStats::Event_LevelInit [testchmb_a_03]
+[GS 418.25] CBaseGameStats::Event_PlayerConnected []
+[GS 418.25] CBaseGameStats::Event_LoadGame [testchmb_a_03] from autosave
+[GS 419.23] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 425.74] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 501.10] CBaseGameStats::Event_LevelShutdown [testchmb_a_03] 75.58 elapsed 314 total
+[GS 501.10] CBaseGameStats::Event_Shutdown [1th session]
+[GS 501.10] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 13.47] CBaseGameStats::Event_MapChange to [background1]
+[GS 13.47] CBaseGameStats::Event_LevelInit [background1]
+[GS 13.56] CBaseGameStats::Event_PlayerConnected []
+[GS 30.55] CBaseGameStats::Event_PreSaveGameLoaded [autosave.sav] in-game
+[GS 30.55] CBaseGameStats::Event_LevelShutdown [background1] 17.09 elapsed 17 total
+[GS 30.55] CBaseGameStats::Event_MapChange to [testchmb_a_03]
+[GS 30.55] CBaseGameStats::Event_LevelInit [testchmb_a_03]
+[GS 31.35] CBaseGameStats::Event_PlayerConnected []
+[GS 31.35] CBaseGameStats::Event_LoadGame [testchmb_a_03] from autosave.sav
+[GS 209.78] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 1079.28] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 1079.28] CBaseGameStats::Event_LevelShutdown [testchmb_a_03] 916.03 elapsed 933 total
+[GS 1079.28] CBaseGameStats::Event_Shutdown [1th session]
+[GS 1079.28] 
+====================================================================
+
+[GS 0.00] CBaseGameStats::Event_Init [1th session]
+[GS 14.63] CBaseGameStats::Event_MapChange to [background1]
+[GS 14.63] CBaseGameStats::Event_LevelInit [background1]
+[GS 14.96] CBaseGameStats::Event_PlayerConnected []
+[GS 295.12] CBaseGameStats::Event_PreSaveGameLoaded [half-life-002.sav] in-game
+[GS 295.12] CBaseGameStats::Event_LevelShutdown [background1] 280.49 elapsed 280 total
+[GS 295.12] CBaseGameStats::Event_MapChange to [testchmb_a_03]
+[GS 295.12] CBaseGameStats::Event_LevelInit [testchmb_a_03]
+[GS 297.46] CBaseGameStats::Event_PlayerConnected []
+[GS 297.46] CBaseGameStats::Event_LoadGame [testchmb_a_03] from half-life-002.sav
+[GS 305.35] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 336.50] CBaseGameStats::Event_SaveGame [testchmb_a_03]
+[GS 336.50] CBaseGameStats::Event_LevelShutdown [testchmb_a_03] 41.38 elapsed 321 total
+[GS 336.50] CBaseGameStats::Event_MapChange to [testchmb_a_04]
+[GS 336.50] CBaseGameStats::Event_LevelInit [testchmb_a_04]
+[GS 336.57] CBaseGameStats::Event_PlayerConnected []
+[GS 336.57] CBaseGameStats::Event_LoadGame [testchmb_a_04] from autosave
+[GS 337.59] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 797.89] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 950.97] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 971.78] CBaseGameStats::Event_SaveGame [testchmb_a_04]
+[GS 971.78] CBaseGameStats::Event_LevelShutdown [testchmb_a_04] 496.04 elapsed 817 total
+[GS 971.78] CBaseGameStats::Event_MapChange to [testchmb_a_05]
+[GS 971.78] CBaseGameStats::Event_LevelInit [testchmb_a_05]
+[GS 971.85] CBaseGameStats::Event_PlayerConnected []
+[GS 971.85] CBaseGameStats::Event_LoadGame [testchmb_a_05] from autosave
+[GS 972.87] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 980.43] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 1129.88] CBaseGameStats::Event_SaveGame [testchmb_a_05]
+[GS 1129.88] CBaseGameStats::Event_LevelShutdown [testchmb_a_05] 31.82 elapsed 848 total
+[GS 1129.88] CBaseGameStats::Event_MapChange to [testchmb_a_06]
+[GS 1129.88] CBaseGameStats::Event_LevelInit [testchmb_a_06]
+[GS 1129.95] CBaseGameStats::Event_PlayerConnected []
+[GS 1129.95] CBaseGameStats::Event_LoadGame [testchmb_a_06] from autosave
+[GS 1130.96] CBaseGameStats::Event_SaveGame [testchmb_a_06]
+[GS 1301.49] CBaseGameStats::Event_SaveGame [testchmb_a_06]
+[GS 1301.49] CBaseGameStats::Event_LevelShutdown [testchmb_a_06] 96.45 elapsed 944 total
+[GS 1301.49] CBaseGameStats::Event_MapChange to [testchmb_a_07]
+[GS 1301.49] CBaseGameStats::Event_LevelInit [testchmb_a_07]
+[GS 1301.57] CBaseGameStats::Event_PlayerConnected []
+[GS 1301.57] CBaseGameStats::Event_LoadGame [testchmb_a_07] from autosave
+[GS 1302.59] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1328.94] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1334.09] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1371.32] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1389.48] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1620.17] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1630.03] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1985.33] CBaseGameStats::Event_SaveGame [testchmb_a_07]
+[GS 1985.33] CBaseGameStats::Event_LevelShutdown [testchmb_a_07] 188.19 elapsed 1132 total
+[GS 1985.33] CBaseGameStats::Event_MapChange to [testchmb_a_08]
+[GS 1985.33] CBaseGameStats::Event_LevelInit [testchmb_a_08]
+[GS 1985.40] CBaseGameStats::Event_PlayerConnected []
+[GS 1985.40] CBaseGameStats::Event_LoadGame [testchmb_a_08] from autosave
+[GS 1986.46] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 2027.39] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 2057.98] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 2082.61] CBaseGameStats::Event_SaveGame [testchmb_a_08]
+[GS 2082.61] CBaseGameStats::Event_LevelShutdown [testchmb_a_08] 84.40 elapsed 1216 total
+[GS 2082.61] CBaseGameStats::Event_MapChange to [testchmb_a_09]
+[GS 2082.61] CBaseGameStats::Event_LevelInit [testchmb_a_09]
+[GS 2082.68] CBaseGameStats::Event_PlayerConnected []
+[GS 2082.68] CBaseGameStats::Event_LoadGame [testchmb_a_09] from autosave
+[GS 2083.70] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 2135.56] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 2160.06] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 2199.19] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 2235.12] CBaseGameStats::Event_SaveGame [testchmb_a_09]
+[GS 2235.12] CBaseGameStats::Event_LevelShutdown [testchmb_a_09] 152.51 elapsed 1368 total
+[GS 2235.12] CBaseGameStats::Event_MapChange to [testchmb_a_10]
+[GS 2235.12] CBaseGameStats::Event_LevelInit [testchmb_a_10]
+[GS 2235.20] CBaseGameStats::Event_PlayerConnected []
+[GS 2235.20] CBaseGameStats::Event_LoadGame [testchmb_a_10] from autosave
+[GS 2236.25] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2251.98] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2290.45] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2291.14] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2322.36] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2324.38] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2341.02] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2384.35] CBaseGameStats::Event_SaveGame [testchmb_a_10]
+[GS 2483.97] CBaseGameStats::Event_LevelShutdown [testchmb_a_10] 208.91 elapsed 1576 total
+[GS 2483.97] CBaseGameStats::Event_Shutdown [1th session]
+[GS 2483.97] 
+====================================================================
+

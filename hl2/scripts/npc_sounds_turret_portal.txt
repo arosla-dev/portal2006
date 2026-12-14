@@ -1,0 +1,373 @@
+// TALKING TURRET 1
+
+"NPC_FloorTurret.TalkActive1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_active_1.wav"
+}
+
+"NPC_FloorTurret.TalkAutosearch1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_autosearch_1.wav"
+}
+
+"NPC_FloorTurret.TalkDeploy1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_deploy_1.wav"
+}
+
+"NPC_FloorTurret.TalkDisabled1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_disabled_1.wav"
+}
+
+"NPC_FloorTurret.TalkRetire1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_retire_1.wav"
+}
+
+"NPC_FloorTurret.TalkSearch1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_search_1.wav"
+}
+
+"NPC_FloorTurret.TalkSuppress1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_suppress_1.wav"
+}
+
+"NPC_FloorTurret.TalkTipped1"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_tipped_1.wav"
+}
+
+
+// TALKING TURRET 2
+
+"NPC_FloorTurret.TalkActive2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_active_2.wav"
+}
+
+"NPC_FloorTurret.TalkAutosearch2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_autosearch_2.wav"
+}
+
+"NPC_FloorTurret.TalkDeploy2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_deploy_2.wav"
+}
+
+"NPC_FloorTurret.TalkDisabled2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_disabled_2.wav"
+}
+
+"NPC_FloorTurret.TalkRetire2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_retire_2.wav"
+}
+
+"NPC_FloorTurret.TalkSearch2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_search_2.wav"
+}
+
+"NPC_FloorTurret.TalkSuppress2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_suppress_2.wav"
+}
+
+"NPC_FloorTurret.TalkTipped2"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_tipped_2.wav"
+}
+
+
+// TALKING TURRET 3
+
+"NPC_FloorTurret.TalkActive3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_active_3.wav"
+}
+
+"NPC_FloorTurret.TalkAutosearch3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_autosearch_3.wav"
+}
+
+"NPC_FloorTurret.TalkDeploy3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_deploy_3.wav"
+}
+
+"NPC_FloorTurret.TalkDisabled3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_disabled_3.wav"
+}
+
+"NPC_FloorTurret.TalkRetire3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_retire_3.wav"
+}
+
+"NPC_FloorTurret.TalkSearch3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_search_3.wav"
+}
+
+"NPC_FloorTurret.TalkSuppress3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_suppress_3.wav"
+}
+
+"NPC_FloorTurret.TalkTipped3"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_tipped_3.wav"
+}
+
+
+// TALKING TURRET
+
+"NPC_FloorTurret.TalkActive4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_active_4.wav"
+}
+
+"NPC_FloorTurret.TalkAutosearch4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_autosearch_4.wav"
+}
+
+"NPC_FloorTurret.TalkDeploy4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_deploy_4.wav"
+}
+
+"NPC_FloorTurret.TalkDisabled4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_disabled_4.wav"
+}
+
+"NPC_FloorTurret.TalkRetire4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_retire_4.wav"
+}
+
+"NPC_FloorTurret.TalkSearch4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_search_4.wav"
+}
+
+"NPC_FloorTurret.TalkSuppress4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_70dB"
+
+	"wave"			"npc/turret_floor/turret_suppress_4.wav"
+}
+
+"NPC_FloorTurret.TalkTipped4"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"npc/turret_floor/turret_tipped_4.wav"
+}
+
+"NPC_FloorTurret.DeployingKlaxon"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_75dB"
+
+	"wave"			"ambient/alarms/klaxon1.wav"
+}

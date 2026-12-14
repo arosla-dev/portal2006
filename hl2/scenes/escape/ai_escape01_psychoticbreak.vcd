@@ -1,0 +1,114 @@
+// Choreo version 1
+actor "Aperture_AI"
+{
+  channel "audio"
+  {
+    event speak "ingredient_list-01"
+    {
+      time 0.100000 22.444603
+      param "Portal.ingredient_list-01"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-02"
+    {
+      time 22.549999 46.506279
+      param "Portal.ingredient_list-02"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-03"
+    {
+      time 46.594444 60.658661
+      param "Portal.ingredient_list-03"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-04"
+    {
+      time 60.805561 81.707077
+      param "Portal.ingredient_list-04"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-05"
+    {
+      time 81.868523 102.269043
+      param "Portal.ingredient_list-05"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-06"
+    {
+      time 102.394440 121.064552
+      param "Portal.ingredient_list-06"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-07"
+    {
+      time 121.161110 140.175934
+      param "Portal.ingredient_list-07"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-08"
+    {
+      time 140.261108 171.274307
+      param "Portal.ingredient_list-08"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-09"
+    {
+      time 171.398148 184.739014
+      param "Portal.ingredient_list-09"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-10"
+    {
+      time 184.850006 200.757645
+      param "Portal.ingredient_list-10"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-11"
+    {
+      time 200.857422 217.446808
+      param "Portal.ingredient_list-11"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ingredient_list-12"
+    {
+      time 217.605545 235.756775
+      param "Portal.ingredient_list-12"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+
+scalesettings
+{
+  "CChoreoView" "36"
+  "RampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "SceneRampTool" "100"
+}
+fps 60
+snap off

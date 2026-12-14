@@ -1,0 +1,488 @@
+<!-- DMXVersion keyvalues2_v1 -->
+"DmeElement"
+{
+	"id" "elementid" "23f5d892-31b3-4b66-b85b-772ae98107af"
+	"particleSystemDefinitions" "element_array" 
+	[
+		"DmeParticleSystemDefinition"
+		{
+			"id" "elementid" "55405c74-f6fe-43a3-a1fe-28a181e141a6"
+			"sequence_number" "int" "0"
+			"rotation_speed" "float" "0"
+			"rotation" "float" "0"
+			"color" "color" "255 255 255 255"
+			"radius" "float" "5"
+			"bounding_box_max" "vector3" "10 10 10"
+			"bounding_box_min" "vector3" "-10 -10 -10"
+			"bounding_box_control_point" "int" "0"
+			"material" "string" "effects\\energyball.vmt"
+			"initial_particles" "int" "0"
+			"max_particles" "int" "1000"
+			"preventNameBasedLookup" "bool" "0"
+			"constraints" "element_array" 
+			[
+			]
+			"forces" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "8841c219-d3a7-4763-affb-5ddcd7b401e8"
+					"operator fade oscillate" "float" "0"
+					"falloff power" "float" "1"
+					"amount of force" "float" "1500"
+					"control point number" "int" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "Pull towards control point"
+					"name" "string" "Pull towards control point"
+				}
+			]
+			"children" "element_array" 
+			[
+			]
+			"emitters" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "e75800e1-19f7-4c2a-8cfd-25636b9eee40"
+					"operator fade oscillate" "float" "0"
+					"num_to_emit" "int" "100"
+					"emission_start_time" "float" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "emit_instantaneously"
+					"name" "string" "emit_instantaneously"
+				}
+			]
+			"initializers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "8bf8e0c8-cf5d-42eb-ae14-560c508139e0"
+					"operator fade oscillate" "float" "0"
+					"rotation_random_exponent" "float" "1"
+					"rotation_offset_max" "float" "360"
+					"rotation_offset_min" "float" "0"
+					"rotation_initial" "float" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "rotation_random"
+					"name" "string" "rotation_random"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "feda2636-7a74-475f-8ebf-17dcbf6b2815"
+					"distance_bias_absolute_value" "vector3" "0 0 0"
+					"operator fade oscillate" "float" "0"
+					"bias in local system" "bool" "0"
+					"distance_bias" "vector3" "1 1 1"
+					"speed_random_exponent" "float" "1"
+					"speed_in_local_coordinate_system_max" "vector3" "0 0 0"
+					"speed_in_local_coordinate_system_min" "vector3" "0 0 0"
+					"speed_max" "float" "0"
+					"speed_min" "float" "0"
+					"control_point_number" "int" "0"
+					"distance_max" "float" "32"
+					"distance_min" "float" "32"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "position_within_sphere"
+					"name" "string" "position_within_sphere"
+				}
+			]
+			"operators" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "5edc2818-bdda-49db-870e-0700676629e7"
+					"operator fade oscillate" "float" "0"
+					"max constraint passes" "int" "3"
+					"drag" "float" "0"
+					"gravity" "vector3" "0 0 0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "basic_movement"
+					"name" "string" "basic_movement"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "1f8e57c8-f0da-467f-b364-7cb66f48aab5"
+					"operator fade oscillate" "float" "0"
+					"scale_bias" "float" "0.5"
+					"ease_in_and_out" "bool" "0"
+					"radius_end_scale" "float" "1"
+					"radius_start_scale" "float" "0"
+					"end_time" "float" "1"
+					"start_time" "float" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "radius_scale"
+					"name" "string" "radius_scale"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "8157bb2b-dd37-4899-baad-94d8c4b3b125"
+					"operator fade oscillate" "float" "0"
+					"end_fade_out_time" "float" "1"
+					"start_fade_out_time" "float" "0.5"
+					"end_fade_in_time" "float" "0.5"
+					"start_fade_in_time" "float" "0"
+					"end_alpha" "float" "0"
+					"start_alpha" "float" "1"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "alpha_fade"
+					"name" "string" "alpha_fade"
+				}
+			]
+			"renderers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "8e457ad6-9e44-4919-9fad-78a90932a709"
+					"operator fade oscillate" "float" "0"
+					"animation_fit_lifetime" "bool" "0"
+					"orientation_type" "int" "0"
+					"animation rate" "float" "0.1000000015"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "render_animated_sprites"
+					"name" "string" "render_animated_sprites"
+				}
+			]
+			"name" "string" "portal_1_charge"
+		},
+		"DmeParticleSystemDefinition"
+		{
+			"id" "elementid" "648157b8-8920-43d2-8e05-cc8627975976"
+			"sequence_number" "int" "0"
+			"rotation_speed" "float" "0"
+			"rotation" "float" "0"
+			"color" "color" "255 198 0 255"
+			"radius" "float" "5"
+			"bounding_box_max" "vector3" "10 10 10"
+			"bounding_box_min" "vector3" "-10 -10 -10"
+			"bounding_box_control_point" "int" "0"
+			"material" "string" "effects\\combinemuzzle2.vmt"
+			"initial_particles" "int" "0"
+			"max_particles" "int" "1000"
+			"preventNameBasedLookup" "bool" "0"
+			"constraints" "element_array" 
+			[
+			]
+			"forces" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "9075b21b-ac68-4924-abbd-66c9050c2a64"
+					"operator fade oscillate" "float" "0"
+					"falloff power" "float" "1"
+					"amount of force" "float" "1500"
+					"control point number" "int" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "Pull towards control point"
+					"name" "string" "Pull towards control point"
+				}
+			]
+			"children" "element_array" 
+			[
+			]
+			"emitters" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "2679ca76-afaa-40f7-afa7-470485bf94be"
+					"operator fade oscillate" "float" "0"
+					"num_to_emit" "int" "100"
+					"emission_start_time" "float" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "emit_instantaneously"
+					"name" "string" "emit_instantaneously"
+				}
+			]
+			"initializers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "fcd251ce-8bff-4755-b4a6-9c14bafa81b9"
+					"operator fade oscillate" "float" "0"
+					"rotation_random_exponent" "float" "1"
+					"rotation_offset_max" "float" "360"
+					"rotation_offset_min" "float" "0"
+					"rotation_initial" "float" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "rotation_random"
+					"name" "string" "rotation_random"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "4e7411d5-7f1d-42f5-b911-25763e754823"
+					"distance_bias_absolute_value" "vector3" "0 0 0"
+					"operator fade oscillate" "float" "0"
+					"bias in local system" "bool" "0"
+					"distance_bias" "vector3" "1 1 1"
+					"speed_random_exponent" "float" "1"
+					"speed_in_local_coordinate_system_max" "vector3" "0 0 0"
+					"speed_in_local_coordinate_system_min" "vector3" "0 0 0"
+					"speed_max" "float" "0"
+					"speed_min" "float" "0"
+					"control_point_number" "int" "0"
+					"distance_max" "float" "32"
+					"distance_min" "float" "32"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "position_within_sphere"
+					"name" "string" "position_within_sphere"
+				}
+			]
+			"operators" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "45c3cf4c-f7a3-470f-acbb-4982ccb55505"
+					"operator fade oscillate" "float" "0"
+					"max constraint passes" "int" "3"
+					"drag" "float" "0"
+					"gravity" "vector3" "0 0 0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "basic_movement"
+					"name" "string" "basic_movement"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "75737c1e-e893-4f73-8ee2-a2d1c5e8a9a3"
+					"operator fade oscillate" "float" "0"
+					"scale_bias" "float" "0.5"
+					"ease_in_and_out" "bool" "0"
+					"radius_end_scale" "float" "1"
+					"radius_start_scale" "float" "0"
+					"end_time" "float" "1"
+					"start_time" "float" "0"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "radius_scale"
+					"name" "string" "radius_scale"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "f222a9d3-3b99-4d5d-810f-6037cf627165"
+					"operator fade oscillate" "float" "0"
+					"end_fade_out_time" "float" "1"
+					"start_fade_out_time" "float" "0.5"
+					"end_fade_in_time" "float" "0.5"
+					"start_fade_in_time" "float" "0"
+					"end_alpha" "float" "0"
+					"start_alpha" "float" "1"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "alpha_fade"
+					"name" "string" "alpha_fade"
+				}
+			]
+			"renderers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "082bcc30-0fce-4b2e-8a7c-7c637871064d"
+					"operator fade oscillate" "float" "0"
+					"animation_fit_lifetime" "bool" "0"
+					"orientation_type" "int" "0"
+					"animation rate" "float" "0.1000000015"
+					"operator end fadeout" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadein" "float" "0"
+					"functionName" "string" "render_animated_sprites"
+					"name" "string" "render_animated_sprites"
+				}
+			]
+			"name" "string" "portal_2_charge"
+		},
+		"DmeParticleSystemDefinition"
+		{
+			"id" "elementid" "e12057e3-25b4-482a-b26d-205673bf47ac"
+			"sequence_number" "int" "0"
+			"rotation_speed" "float" "0"
+			"rotation" "float" "0"
+			"color" "color" "255 255 255 255"
+			"radius" "float" "5"
+			"bounding_box_max" "vector3" "10 10 10"
+			"bounding_box_min" "vector3" "-10 -10 -10"
+			"bounding_box_control_point" "int" "0"
+			"material" "string" "effects\\energyball.vmt"
+			"initial_particles" "int" "0"
+			"max_particles" "int" "1000"
+			"preventNameBasedLookup" "bool" "0"
+			"constraints" "element_array" 
+			[
+			]
+			"forces" "element_array" 
+			[
+			]
+			"children" "element_array" 
+			[
+			]
+			"emitters" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "31e3091e-e3d1-49a8-af2e-b742c3ab3052"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"emission_start_time" "float" "0"
+					"num_to_emit" "int" "100"
+					"operator fade oscillate" "float" "0"
+					"functionName" "string" "emit_instantaneously"
+					"name" "string" "emit_instantaneously"
+				}
+			]
+			"initializers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "b91e81f9-9a48-4812-ad25-7b31d3bbd4d6"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"rotation_initial" "float" "0"
+					"rotation_offset_min" "float" "0"
+					"rotation_offset_max" "float" "360"
+					"rotation_random_exponent" "float" "1"
+					"operator fade oscillate" "float" "0"
+					"functionName" "string" "rotation_random"
+					"name" "string" "rotation_random"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "d1da57ff-90d9-4f19-b686-01d45e78f406"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"distance_min" "float" "1"
+					"distance_max" "float" "1"
+					"control_point_number" "int" "0"
+					"speed_min" "float" "0"
+					"speed_max" "float" "0"
+					"speed_in_local_coordinate_system_min" "vector3" "0 0 0"
+					"speed_in_local_coordinate_system_max" "vector3" "0 0 1000"
+					"speed_random_exponent" "float" "1"
+					"distance_bias" "vector3" "1 1 1"
+					"bias in local system" "bool" "0"
+					"operator fade oscillate" "float" "0"
+					"distance_bias_absolute_value" "vector3" "0 0 0"
+					"functionName" "string" "position_within_sphere"
+					"name" "string" "position_within_sphere"
+				}
+			]
+			"operators" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "6b2b15c7-14a3-4a8d-aa12-3236bc82188e"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"gravity" "vector3" "0 0 0"
+					"drag" "float" "0"
+					"max constraint passes" "int" "3"
+					"operator fade oscillate" "float" "0"
+					"functionName" "string" "basic_movement"
+					"name" "string" "basic_movement"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "c53c59d2-1284-4453-8871-17126cd43250"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"start_time" "float" "0"
+					"end_time" "float" "1"
+					"radius_start_scale" "float" "1"
+					"radius_end_scale" "float" "0"
+					"ease_in_and_out" "bool" "0"
+					"scale_bias" "float" "0.5"
+					"operator fade oscillate" "float" "0"
+					"functionName" "string" "radius_scale"
+					"name" "string" "radius_scale"
+				},
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "34b54b13-aef5-49de-a956-53513d66e85f"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"start_alpha" "float" "1"
+					"end_alpha" "float" "0"
+					"start_fade_in_time" "float" "0"
+					"end_fade_in_time" "float" "0.5"
+					"start_fade_out_time" "float" "0.5"
+					"end_fade_out_time" "float" "1"
+					"operator fade oscillate" "float" "0"
+					"functionName" "string" "alpha_fade"
+					"name" "string" "alpha_fade"
+				}
+			]
+			"renderers" "element_array" 
+			[
+				"DmeParticleOperator"
+				{
+					"id" "elementid" "bfe89eba-4009-49d7-95ec-85ecd1d6e935"
+					"operator start fadein" "float" "0"
+					"operator end fadein" "float" "0"
+					"operator start fadeout" "float" "0"
+					"operator end fadeout" "float" "0"
+					"animation rate" "float" "0.1000000015"
+					"orientation_type" "int" "0"
+					"animation_fit_lifetime" "bool" "0"
+					"operator fade oscillate" "float" "0"
+					"functionName" "string" "render_animated_sprites"
+					"name" "string" "render_animated_sprites"
+				}
+			]
+			"name" "string" "portalgun_1_cleanser"
+		}
+	]
+	"name" "string" "untitled"
+}
+
