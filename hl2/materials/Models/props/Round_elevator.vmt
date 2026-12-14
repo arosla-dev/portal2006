@@ -1,0 +1,6 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "models\props/Round_elevator"
+//	"$bumpmap" "models/props/test_button_normal"
+        "$selfillum" 1
+}

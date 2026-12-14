@@ -1,0 +1,46 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "Concrete/observationwall_001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+	"$envmap" "env_cubemap"
+
+	"LightmappedGeneric_HDR_DX9"
+	{
+		"$bumpmap" "concrete/observationwall_001a_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmapcontrast" 1
+		"$envmapsaturation" 1
+		"$envmaptint" "[ .40 .40 .40 ]"
+	}
+
+	"LightmappedGeneric_DX9"
+	{
+		"$bumpmap" "concrete/observationwall_001a_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmapcontrast" 1
+		"$envmapsaturation" 1
+		"$envmaptint" "[ .40 .40 .40 ]"
+	}
+
+	"LightmappedGeneric_DX8"
+	{
+		"$bumpmap" "Concrete/observationwall_001a_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+		"$envmapcontrast" 1
+		"$envmapsaturation" 1
+		"$envmaptint" "[ .40 .40 .40 ]"
+	}
+
+	"LightmappedGeneric_NoBump_DX8"
+	{
+		"$basetexture" "Concrete/observationwall_001a"
+		"$basealphaenvmapmask" 1
+		"$envmaptint" "[ .40 .40 .40 ]"
+	}
+
+}

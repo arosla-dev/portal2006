@@ -1,0 +1,24 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "models\weapons\w_models/portalgun/w_portalgun"
+}
+
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\weapons\w_models/portalgun/w_portalgun"
+
+
+	"$bumpmap" "models\weapons\w_models/portalgun/w_portalgun_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\weapons\w_models/portalgun/w_portalgun_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\weapons\w_models/portalgun/w_portalgun_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+    "$selfillum" 1
+}

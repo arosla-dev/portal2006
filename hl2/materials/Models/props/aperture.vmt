@@ -1,0 +1,40 @@
+"UnlitTwoTexture"
+{
+	"$model" 1
+	"$baseTexture" "models\props/aperture"
+//	"$baseTexture" "dev/dev_scanline"
+//	"$texture2"	"models\props/aperture"
+	"$texture2"	"dev/dev_scanline"
+	"$translucent" "1"
+	"$additive" 1
+//	"$alpha" 1
+//	"$nodecal" 1
+//	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .1 .1 1]"
+	"$selfillum" 1
+//	"$nocull" 1
+
+
+
+	"Proxies"
+	{
+//		"TextureScroll"
+//		{
+//			"texturescrollvar" "$basetexture"
+//			"texturescrollrate" .3
+//			"texturescrollangle" 270
+//
+//		}		
+
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" .5
+			"texturescrollangle" 90
+
+		}
+	}
+
+}
+

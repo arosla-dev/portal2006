@@ -1,0 +1,11 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "Glass/glasswindow_frosted"
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+	"$envmaptint" "[.20 .30 .35]"
+	"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+}

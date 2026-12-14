@@ -1,0 +1,6 @@
+//"LightmappedGeneric"
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/chapters/xbox/chapter9a"
+	"$vertexalpha" 1
+}

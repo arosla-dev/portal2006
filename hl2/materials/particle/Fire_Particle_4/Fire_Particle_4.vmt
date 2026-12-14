@@ -1,0 +1,9 @@
+"SpriteCard"
+{
+	$basetexture "particle/fire_particle_4/fire_particle_4.vtf"
+	$basetexture2 "particle/fire_particle_4/fire_particle_4.vtf"
+	$addbasetexture2 4
+//	$addbasetexture2 2
+//	$addbasetexture2 1.5
+	$overbrightfactor 3.5
+}

@@ -1,0 +1,17 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "effects\Countdown"
+
+
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 1 
+		}
+	}
+
+
+}

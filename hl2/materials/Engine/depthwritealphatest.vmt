@@ -1,0 +1,7 @@
+"DepthWrite"
+{
+	"$no_fullbright" 1
+	"$model" 0
+	"%noToolTexture" 1
+	"$alphatest" 1
+}

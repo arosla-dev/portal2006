@@ -1,0 +1,14 @@
+// envmaptint_fix
+"LightmappedGeneric"
+{
+	"$basetexture" "Metal/metalfloor_bts_001b"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"$bumpmap" "Metal/metalfloor_bts_001b_normal"
+	"$envmaptint" "[ .56 .56 .56 ]"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"%noportal" 1
+}

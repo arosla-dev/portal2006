@@ -1,0 +1,22 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"Models/props_animsigns/signage_num19_frame"
+
+
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+
+	"Proxies"
+	{
+
+
+		"MaterialModifyAnimated"
+//		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 15
+		}
+
+	}
+}

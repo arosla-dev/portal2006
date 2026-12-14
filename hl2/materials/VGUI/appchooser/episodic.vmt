@@ -1,0 +1,6 @@
+//"LightmappedGeneric"
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/appchooser/episodic"
+	"$vertexalpha" 1
+}

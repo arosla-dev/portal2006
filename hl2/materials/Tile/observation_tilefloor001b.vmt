@@ -1,0 +1,13 @@
+// envmaptint_fix
+"LightmappedGeneric"
+{
+	"$baseTexture" "Tile/observation_tilefloor001b"	
+	"$surfaceprop" "tile"
+	"%keywords" "portal"
+	"$bumpmap" "tile/observation_tilefloor001b_normal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ .25 .25 .25 ]"
+}

@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\props_bts/clear_tubes_broken_glass"
+	"$additive" 1
+
+	"$bumpmap" "models\props_bts/clear_tubes_glass_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props_bts/clear_tubes_glass_exponent"
+	"$phongboost" "20"	
+	"$lightwarptexture" "models\props_bts/clear_tubes_glass_lightwarp"
+	"$phongfresnelranges"	"[1 2 5]"
+
+	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+	"$alphaenvmapmask" 1
+
+}

@@ -1,0 +1,6 @@
+//"LightmappedGeneric"
+"UnlitGeneric"
+{
+	"$baseTexture" "vgui/appchooser/hl2"
+	"$vertexalpha" 1
+}

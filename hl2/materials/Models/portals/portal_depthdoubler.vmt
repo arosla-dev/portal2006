@@ -1,0 +1,43 @@
+//used to fake infinite portal depth, only seen at depth level 2 in stencil mode and replaces stencil drawing at that level
+"Portal"
+{
+	"$model" "0" 								//used with dynamic meshes
+	"$basetexture" "_rt_DepthDoubler" 					//what we rendered to the screen last frame, except the view model/hud
+	"$staticblendtexture" "models/portals/portal_static_1" 	//texture that occludes viewing through a portal when unlinked
+	"$staticblendtextureframe" "0"
+	"$alphamasktexture" "models/portals/portal_mask_opening" 	//alpha mask for defining the portal's edges
+	"$alphamasktextureframe" "0"
+	"$staticamount" "0" 							//amount of $staticblendtexture to mix in, designed to be controlled by "PortalStatic" proxy
+	"$fogcompatible" "1"
+	"Proxies"
+	{
+		"PortalStatic" 							//copies portal static from CPortalRender::m_fStaticAmount
+		{
+			"resultVar" "$staticamount"
+		}
+		"AnimatedTexture" 						//animate occlusion texture to look like a pool
+		{
+			"animatedtexturevar" "$staticblendtexture"
+			"animatedtextureframenumvar" "$staticblendtextureframe"
+			"animatedtextureframerate" 22
+		}
+
+
+
+		"PortalPickAlphaMask" 						//uses CPortalRender::m_fOpenAmount to animate a texture. Switches to idletexture when fully open
+		{
+			"maskTextureVar" "$alphamasktexture"
+			"maskFrameVar" "$alphamasktextureframe"
+			"openingTexture" "models/portals/portal_mask_opening"
+			"idleTexture" "models/portals/portal_mask"
+		}
+
+		"AnimateSpecificTexture" 					//animates a texture like "AnimatedTexture", but *ONLY* if "onlyAnimateOnTexture" is the current texture used by "animatedtexturevar"s variable
+		{
+			"onlyAnimateOnTexture" "models/portals/portal_mask"
+			"animatedtexturevar" "$alphamasktexture"
+			"animatedtextureframenumvar" "$alphamasktextureframe"
+			"animatedtextureframerate" 22
+		}
+	}
+}

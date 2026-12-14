@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "signage/power"
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}

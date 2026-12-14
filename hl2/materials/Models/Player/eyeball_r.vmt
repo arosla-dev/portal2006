@@ -1,0 +1,7 @@
+"eyes"
+{
+	"$basetexture" "models/player/eyeball_r"
+	"$iris" "models/player/pupil_r"
+	"$halflambert" 1
+	"$glint" 1
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\props/radio"
+
+  "$selfillum" 1
+
+}

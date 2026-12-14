@@ -1,0 +1,63 @@
+"unlitgeneric"
+//"PortalStaticOverlay"
+{
+	"$model" "1"
+	"$staticblendtexture" "models/portals/portal_static_2"
+	"$staticblendtextureframe" "0"
+	"$alphamasktexture" "models/portals/portal_mask"
+
+//	"$alphamasktexture" "models/portals/portal_static_2"
+
+	"$alphamasktextureframe" "0"
+	"$staticamount" "0"
+
+	"$bluramount" "1"
+//	"$scale" "[1 1]"
+//	"$dudvmap" "models/effects/portal_camera_dudv"
+	"$bumpframe" 0
+	"$translucent" 1
+
+
+	"$basetexture" "models/portals/orange_swirl"
+	"$additive" 1
+
+
+
+	"Proxies"
+	{
+		"PortalStatic"
+		{
+			"resultVar" "$staticamount"
+		}
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$staticblendtexture"
+			"animatedtextureframenumvar" "$staticblendtextureframe"
+			"animatedtextureframerate" 22
+		}
+
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 15
+		}
+
+		"PortalPickAlphaMask"
+		{
+			"maskTextureVar" "$alphamasktexture"
+			"maskFrameVar" "$alphamasktextureframe"
+			"openingTexture" "models/portals/portal_static_2_opening"
+			"idleTexture" "models/portals/portal_static_2"
+		}
+
+		"AnimateSpecificTexture"
+		{
+			"onlyAnimateOnTexture" "models/portals/portal_mask"
+			"animatedtexturevar" "$alphamasktexture"
+			"animatedtextureframenumvar" "$alphamasktextureframe"
+			"animatedtextureframerate" 22
+		}
+
+	}
+}

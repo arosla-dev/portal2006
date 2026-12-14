@@ -1,0 +1,9 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "Concrete/xbox_concrete_modular_floor001a"
+	"$surfaceprop" "concrete"
+	//"$ssbump" "1"
+	"$bumpmap" "Concrete/concrete_modular_floor001a_normal"
+	"%keywords" "portal"
+
+}
