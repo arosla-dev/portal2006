@@ -1,2 +1,6 @@
 /hl2/SAVE
 *.tmp
+/hl2/maps/soundcache
+/hl2/screenshots
+/platform/config
+hl2/modelsounds.cache
