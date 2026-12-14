@@ -1,0 +1,5 @@
+\\fileserver\vmpi\shadercompile_cache
+shadercompile.exe
+shadercompile.dll
+tier0.dll
+vstdlib.dll

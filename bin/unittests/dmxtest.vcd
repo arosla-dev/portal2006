@@ -1,0 +1,317 @@
+// Choreo version 1
+event section "pause"
+{
+  time 3.718996 -1.000000
+  param "noaction"
+}
+event stoppoint "stop"
+{
+  time 16.171772 -1.000000
+  param "noaction"
+}
+event loop "Loop1"
+{
+  time 10.968254 -1.000000
+  param "2.000000"
+  loopcount "0"
+}
+actor "Alyx"
+{
+  channel "audio"
+  {
+    event speak "ep_01.al_stalkeromg"
+    {
+      time 3.973119 5.481464
+      param "citadel.eli_alyx01"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "ep_01.al_stalkeromg"
+    {
+      time 7.995342 9.504230
+      param "eli_lab.mo_gowithalyx01"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+      cc_noattenuate
+    }
+    event speak "ep_01.al_stalkeromg"
+    {
+      time 12.128675 13.720376
+      param "citadel.eli_alyxsweetheart"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+      cc_noattenuate
+    }
+  }
+  channel "look at"
+  {
+    event lookat "mark_look_stalkerswork_1"
+    {
+      time 3.211061 7.841217
+      param "mark_look_stalkerswork_1"
+      event_ramp 
+      {
+        0.4120 0.6724
+        0.5520 0.7960
+        4.0682 0.9940
+        4.5582 0.0439
+        4.6302 0.0000
+      }
+    }
+  }
+  channel "moveto"
+  {
+    event moveto "mark_al_look_stalkers_1"
+    {
+      time 0.265847 4.139593
+      param "mark_al_look_stalkers_1"
+      param2 "Run"
+      event_ramp 
+      {
+        0.0000 0.9880
+        3.4006 1.0000
+        3.7093 0.3765
+      }
+      resumecondition
+      distancetotarget 56.00
+    }
+  }
+  channel "face to"
+  {
+    event face "mark_look_stalkerswork_1"
+    {
+      time 2.510664 10.833681
+      param "mark_look_stalkerswork_1"
+      event_ramp leftedge curve_default_to_curve_easeout 0.500 rightedge curve_kochanek_to_curve_default 0.500
+      {
+        0.4880 0.6707
+        1.2180 0.9840
+        3.9533 0.0706
+        7.1297 0.9920
+      }
+    }
+  }
+  channel "Trigger"
+  {
+    event interrupt "int"
+    {
+      time 8.593996 13.755106
+      param ""
+      tags
+      {
+        "Foozle2" 0.465517
+      }
+    }
+    event generic "Holster"
+    {
+      time 2.696876 3.514336
+      param "AI_HOLSTER"
+      param2 "Alyx"
+    }
+  }
+  channel "Postures"
+  {
+    event expression "Expression"
+    {
+      time 1.711111 2.211111
+      param "phonemes"
+      param2 "er2"
+    }
+    event sequence "Posture"
+    {
+      time 6.317460 11.706348
+      param "Idle02"
+      tags
+      {
+        "Foozle" 0.508264
+      }
+    }
+    active "0"
+  }
+  channel "bodyaccent"
+  {
+  }
+  channel "Gestures"
+  {
+    event gesture "NULL"
+    {
+      time 0.000000 3.791219
+      param ""
+    }
+    event gesture "head shake"
+    {
+      time 8.999722 14.751255
+      param "A_bg_hshake"
+      event_ramp 
+      {
+        0.1200 0.9210
+        1.5800 0.9803
+        3.1111 0.9928
+        3.6267 0.9647
+      }
+      absolutetags playback_time
+      {
+        "apex" 0.083838
+        "extreme" 0.282898
+        "loop" 0.359009
+        "end" 1.000000
+      }
+      absolutetags shifted_time
+      {
+        "apex" 0.132653
+        "extreme" 0.479592
+        "loop" 0.612245
+        "end" 0.714286
+      }
+      sequenceduration 3.300000
+    }
+  }
+  channel "armpose"
+  {
+  }
+  channel "head"
+  {
+  }
+  channel "facial"
+  {
+    event flexanimation "a"
+    {
+      time 3.763441 20.138441
+      param ""
+      flexanimations samples_use_time
+      {
+        "lid_raiser" combo 
+        {
+          0.1814 0.1700
+          0.3902 0.9200
+          0.5568 0.2600
+          0.7972 0.7500 "curve_default_to_curve_hold"
+          1.0250 0.2600 "curve_default_to_curve_hold"
+          1.2170 0.6800 "curve_default_to_curve_hold"
+          1.4363 0.3700 "curve_default_to_curve_easeout"
+          1.6261 0.6200 "curve_default_to_curve_easeout"
+          1.8054 0.3400
+          1.9319 0.5200 "curve_default_to_curve_kochanek"
+          2.2188 0.3600 "curve_default_to_curve_kochanek"
+          2.3981 0.7800
+          2.4740 0.3800
+          3.0746 0.8900 "curve_default_to_curve_easein"
+          3.7308 0.4100 "curve_default_to_curve_linear_interp"
+          4.3819 0.9100 "curve_linear_interp_to_curve_easein"
+          5.0123 0.1700
+          5.9579 0.4800
+          6.1336 0.7100
+        }
+        {
+        }
+        "half_closed" disabled 
+        {
+          0.1814 0.1700
+          0.3902 0.9200
+          0.5568 0.2600
+          0.7972 0.7500
+          1.0250 0.2600
+          1.2170 0.6800
+          1.4363 0.3700
+          1.6261 0.6200
+          1.8054 0.3400
+          1.9319 0.5200
+          2.2188 0.3600
+          2.3981 0.7800
+          2.4740 0.3800
+          3.0746 0.8900
+          3.7308 0.4100
+          4.3819 0.9100
+          5.0123 0.1700
+          5.9579 0.4800
+          6.1336 0.7100
+        }
+        "cheek_raiser" combo leftedge curve_default_to_curve_easeout 0.200 rightedge curve_easeinout_to_curve_default 0.700 
+        {
+          0.1814 0.1700
+          0.3902 0.9200
+          0.5568 0.2600
+          0.7972 0.7500
+          1.0250 0.2600
+          1.2170 0.6800
+          1.4363 0.3700
+          1.6261 0.6200
+          1.8054 0.3400
+          1.9319 0.5200
+          2.2188 0.3600
+          2.3981 0.7800
+          2.4740 0.3800
+          3.0746 0.8900
+          3.7308 0.4100
+          4.3819 0.9100
+          5.0123 0.1700
+          5.9579 0.4800
+          6.1336 0.7100
+        }
+        {
+          0.8578 0.2800
+          1.1833 0.8900
+          1.8034 0.2900
+          2.8265 0.5200
+          4.3767 0.2100 "curve_default_to_curve_easein"
+          4.9141 0.7300 "curve_default_to_curve_easein"
+          5.6634 0.3300
+        }
+      }
+    }
+  }
+  channel "sequence"
+  {
+  }
+  faceposermodel "models\alyx.mdl"
+}
+
+actor "Kleiner"
+{
+  channel "Channel1"
+  {
+    event interrupt "Interrupt"
+    {
+      time 0.608696 5.515875
+      param "Foo"
+    }
+    event permitresponses "Permit Responses"
+    {
+      time 6.936508 18.547619
+      param "Foo"
+    }
+    event face "Face"
+    {
+      time 5.733334 6.522223
+      param "Alyx"
+      lockbodyfacing
+    }
+    event face "Face"
+    {
+      time 19.044445 19.833334
+      param "Alyx"
+    }
+    active "0"
+  }
+  faceposermodel "models\kleiner.mdl"
+  active "0"
+}
+
+mapname "maps\d2_prison\07_actormarks.bsp"
+scene_ramp leftedge curve_default_to_curve_easein 0.950 rightedge curve_easeinout_to_curve_default 0.950
+{
+  0.8160 0.9442
+}
+scalesettings
+{
+  "CChoreoView" "30"
+  "SceneRampTool" "100"
+  "ExpressionTool" "40"
+  "GestureTool" "34"
+  "RampTool" "30"
+}
+fps 60
+snap off

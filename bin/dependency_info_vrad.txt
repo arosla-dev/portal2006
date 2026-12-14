@@ -1,0 +1,11 @@
+\\fileserver\vmpi\vrad_cache
+vrad.exe
+shaderapiempty.dll
+materialsystem.dll
+vrad.dll
+tier0.dll
+vstdlib.dll
+optional mysql_wrapper.dll
+libmysql.dll
+vphysics.dll
+dbinfo_vrad.txt

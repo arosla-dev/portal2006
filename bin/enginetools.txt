@@ -1,0 +1,10 @@
+"enginetools"
+{
+	"library"	"tools/ifm.dll"
+	"library"	"tools/sampletool.dll"
+	"library"	"tools/actbusy.dll"
+	"library"	"tools/vmt.dll"
+	"library"	"tools/commedit.dll"
+	"library"	"tools/vcdblock.dll"
+	"library"	"tools/pet.dll"
+}

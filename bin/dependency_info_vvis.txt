@@ -1,0 +1,8 @@
+\\fileserver\vmpi\vvis_cache
+vvis.exe
+vvis.dll
+tier0.dll
+vstdlib.dll
+optional mysql_wrapper.dll
+libmysql.dll
+dbinfo_vvis.txt

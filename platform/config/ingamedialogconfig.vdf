@@ -1,0 +1,764 @@
+"UserConfigData"
+{
+	"Servers"
+	{
+		"Pages"
+		{
+			"InternetGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"0_width"		"16"
+					"1_hidden"		"1"
+					"1_width"		"16"
+					"2_hidden"		"0"
+					"2_width"		"16"
+					"3_hidden"		"0"
+					"3_width"		"129"
+					"4_hidden"		"1"
+					"4_width"		"64"
+					"5_hidden"		"0"
+					"5_width"		"112"
+					"6_hidden"		"0"
+					"6_width"		"55"
+					"7_hidden"		"0"
+					"7_width"		"90"
+					"8_hidden"		"0"
+					"8_width"		"172"
+				}
+			}
+			"FavoriteGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"0_width"		"16"
+					"1_hidden"		"1"
+					"1_width"		"16"
+					"2_hidden"		"0"
+					"2_width"		"16"
+					"3_hidden"		"0"
+					"3_width"		"50"
+					"4_hidden"		"1"
+					"4_width"		"64"
+					"5_hidden"		"0"
+					"5_width"		"112"
+					"6_hidden"		"0"
+					"6_width"		"55"
+					"7_hidden"		"0"
+					"7_width"		"90"
+					"8_hidden"		"0"
+					"8_width"		"55"
+				}
+			}
+			"HistoryGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"0_width"		"16"
+					"1_hidden"		"1"
+					"1_width"		"16"
+					"2_hidden"		"0"
+					"2_width"		"16"
+					"3_hidden"		"0"
+					"3_width"		"50"
+					"4_hidden"		"1"
+					"4_width"		"64"
+					"5_hidden"		"0"
+					"5_width"		"112"
+					"6_hidden"		"0"
+					"6_width"		"55"
+					"7_hidden"		"0"
+					"7_width"		"90"
+					"8_hidden"		"0"
+					"8_width"		"55"
+					"9_hidden"		"0"
+					"9_width"		"100"
+				}
+			}
+			"SpectateGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"0_width"		"16"
+					"1_hidden"		"1"
+					"1_width"		"16"
+					"2_hidden"		"0"
+					"2_width"		"16"
+					"3_hidden"		"0"
+					"3_width"		"50"
+					"4_hidden"		"1"
+					"4_width"		"64"
+					"5_hidden"		"0"
+					"5_width"		"112"
+					"6_hidden"		"0"
+					"6_width"		"55"
+					"7_hidden"		"0"
+					"7_width"		"90"
+					"8_hidden"		"0"
+					"8_width"		"55"
+				}
+			}
+			"LanGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"0_width"		"16"
+					"1_hidden"		"1"
+					"1_width"		"16"
+					"2_hidden"		"0"
+					"2_width"		"16"
+					"3_hidden"		"0"
+					"3_width"		"50"
+					"4_hidden"		"1"
+					"4_width"		"64"
+					"5_hidden"		"0"
+					"5_width"		"112"
+					"6_hidden"		"0"
+					"6_width"		"55"
+					"7_hidden"		"0"
+					"7_width"		"90"
+					"8_hidden"		"0"
+					"8_width"		"55"
+				}
+			}
+			"FriendsGames"
+			{
+				"gamelist"
+				{
+					"0_hidden"		"0"
+					"0_width"		"16"
+					"1_hidden"		"1"
+					"1_width"		"16"
+					"2_hidden"		"0"
+					"2_width"		"16"
+					"3_hidden"		"0"
+					"3_width"		"50"
+					"4_hidden"		"1"
+					"4_width"		"64"
+					"5_hidden"		"0"
+					"5_width"		"112"
+					"6_hidden"		"0"
+					"6_width"		"55"
+					"7_hidden"		"0"
+					"7_width"		"90"
+					"8_hidden"		"0"
+					"8_width"		"55"
+				}
+			}
+		}
+		"DialogServerBrowser.res"
+		{
+			"GameTabs"
+			{
+				"InternetGames"
+				{
+				}
+				"FavoriteGames"
+				{
+				}
+				"HistoryGames"
+				{
+				}
+				"SpectateGames"
+				{
+				}
+				"LanGames"
+				{
+				}
+				"FriendsGames"
+				{
+				}
+			}
+		}
+	}
+	"resource"
+	{
+		"particlesystemdefinitionbrowser.res"
+		{
+			"ParticleSystems"
+			{
+				"0_hidden"		"0"
+				"0_width"		"536"
+			}
+		}
+		"particlefunctionpicker.res"
+		{
+			"ParticleFunctionList"
+			{
+				"0_hidden"		"0"
+				"0_width"		"238"
+			}
+			"xpos"		"546"
+			"ypos"		"194"
+			"wide"		"268"
+			"tall"		"380"
+		}
+		"vmtpicker.res"
+		{
+			"PreviewSplitter"
+			{
+				"child0"
+				{
+					"AssetSplitter"
+					{
+						"child1"
+						{
+							"AssetBrowser"
+							{
+								"0_hidden"		"0"
+								"0_width"		"52"
+								"1_hidden"		"0"
+								"1_width"		"286"
+							}
+						}
+						"0_splitter_pos"		"200.000000"
+						"1_splitter_pos"		"400.000000"
+					}
+				}
+				"child1"
+				{
+					"2D3DSplitter"
+					{
+						"0_splitter_pos"		"200.000000"
+						"1_splitter_pos"		"400.000000"
+					}
+				}
+				"0_splitter_pos"		"367.500122"
+				"1_splitter_pos"		"735.000000"
+			}
+			"FolderFilter"		"effects\\"
+			"vmtpickerframe.res"		"
+		{
+			"
+			"AssetPicker"		"
+			{
+				"
+			"PreviewSplitter"		"
+				{
+					"
+			"child0"		"
+					{
+						"
+			"AssetSplitter"		"
+						{
+							"
+			"child1"		"
+							{
+								"
+			"AssetBrowser"		"
+								{
+									"
+			"0_hidden"		"		"
+			"0"		"
+									"
+			"0_width"		"		"
+			"52"		"
+									"
+			"1_hidden"		"		"
+			"0"		"
+									"
+			"1_width"		"		"
+			"279"		"
+								}
+							}
+							"
+			"0_splitter_pos"		"		"
+			"200.000000"		"
+							"
+			"1_splitter_pos"		"		"
+			"400.000000"		"
+						}
+					}
+					"
+			"child1"		"
+					{
+						"
+			"2D3DSplitter"		"
+						{
+							"
+			"0_splitter_pos"		"		"
+			"200.000000"		"
+							"
+			"1_splitter_pos"		"		"
+			"400.000000"		"
+						}
+					}
+					"
+			"0_splitter_pos"		"		"
+			"360.500305"		"
+					"
+			"1_splitter_pos"		"		"
+			"721.000000"		"
+				}
+				"
+			"FolderFilter"		"		"
+			"effects\\"		"
+			}
+			"
+			"xpos"		"		"
+			"319"		"
+			"
+			"ypos"		"		"
+			"154"		"
+			"
+			"wide"		"		"
+			"721"		"
+			"
+			"tall"		"		"
+			"460"		"
+		}
+	}
+}
+"
+		}
+		"vmtpickerframe.res"
+		{
+			"AssetPicker"
+			{
+				"PreviewSplitter"
+				{
+					"child0"
+					{
+						"AssetSplitter"
+						{
+							"child1"
+							{
+								"AssetBrowser"
+								{
+									"0_hidden"		"0"
+									"0_width"		"52"
+									"1_hidden"		"0"
+									"1_width"		"286"
+								}
+							}
+							"0_splitter_pos"		"200.000000"
+							"1_splitter_pos"		"400.000000"
+						}
+					}
+					"child1"
+					{
+						"2D3DSplitter"
+						{
+							"0_splitter_pos"		"200.000000"
+							"1_splitter_pos"		"400.000000"
+						}
+					}
+					"0_splitter_pos"		"367.500122"
+					"1_splitter_pos"		"735.000000"
+				}
+				"FolderFilter"		"effects\"
+			}
+			"
+				"xpos"		"		"
+				"312"		"
+			"
+				"ypos"		"		"
+				"154"		"
+			"
+				"wide"		"		"
+				"735"		"
+			"
+				"tall"		"		"
+				"460"		"
+		}
+		"
+				"particlechildrenpicker.res"		"
+		{
+			"
+				"ParticleChildrenList"		"
+			{
+				"
+				"0_hidden"		"		"
+				"0"		"
+				"
+				"0_width"		"		"
+				"238"		"
+			}
+			"
+				"xpos"		"		"
+				"546"		"
+			"
+				"ypos"		"		"
+				"194"		"
+			"
+				"wide"		"		"
+				"268"		"
+			"
+				"tall"		"		"
+				"380"		"
+		}
+		"
+				"perforcefilelist.res"		"
+		{
+			"
+				"Browser"		"
+			{
+				"
+				"0_hidden"		"		"
+				"0"		"
+				"
+				"0_width"		"		"
+				"52"		"
+				"
+				"1_hidden"		"		"
+				"0"		"
+				"
+				"1_width"		"		"
+				"498"		"
+			}
+			"
+				"xpos"		"		"
+				"390"		"
+			"
+				"ypos"		"		"
+				"194"		"
+			"
+				"wide"		"		"
+				"580"		"
+			"
+				"tall"		"		"
+				"380"		"
+		}
+	}
+}
+"
+			}
+		}
+		"particlechildrenpicker.res"
+		{
+			"ParticleChildrenList"
+			{
+				"0_hidden"		"0"
+				"0_width"		"238"
+			}
+			"xpos"		"546"
+			"ypos"		"194"
+			"wide"		"268"
+			"tall"		"380"
+		}
+		"perforcefilelist.res"
+		{
+			"Browser"
+			{
+				"0_hidden"		"0"
+				"0_width"		"52"
+				"1_hidden"		"0"
+				"1_width"		"498"
+			}
+			"xpos"		"390"
+			"ypos"		"194"
+			"wide"		"580"
+			"tall"		"380"
+		}
+		"assetpicker.res"
+		{
+			"AssetSplitter"
+			{
+				"child1"
+				{
+					"AssetBrowser"
+					{
+						"0_hidden"		"0"
+						"0_width"		"52"
+						"1_hidden"		"0"
+						"1_width"		"186"
+					}
+				}
+				"0_splitter_pos"		"160.000000"
+				"1_splitter_pos"		"320.000000"
+			}
+			"Filter"		"portaldemo_barcelona.bsp"
+		}
+		"assetpickerframe.res"
+		{
+			"AssetPicker"
+			{
+				"AssetSplitter"
+				{
+					"child1"
+					{
+						"AssetBrowser"
+						{
+							"0_hidden"		"0"
+							"0_width"		"52"
+							"1_hidden"		"0"
+							"1_width"		"186"
+						}
+					}
+					"0_splitter_pos"		"160.000000"
+					"1_splitter_pos"		"320.000000"
+				}
+				"Filter"		"portaldemo_barcelona.bsp"
+			}
+			"xpos"		"826"
+			"ypos"		"350"
+			"wide"		"268"
+			"tall"		"380"
+		}
+		"commentarynodebrowserpanel.res"
+		{
+			"Entities"
+			{
+				"0_hidden"		"0"
+				"0_width"		"174"
+				"1_hidden"		"0"
+				"1_width"		"176"
+			}
+		}
+		"soundpickerframe.res"
+		{
+			"AssetPicker"
+			{
+				"ViewsSheet"
+				{
+					"WavPage"
+					{
+						"AssetSplitter"
+						{
+							"child1"
+							{
+								"AssetBrowser"
+								{
+									"0_hidden"		"0"
+									"0_width"		"20"
+									"1_hidden"		"0"
+									"1_width"		"413"
+								}
+							}
+							"0_splitter_pos"		"140.000000"
+							"1_splitter_pos"		"280.000000"
+						}
+					}
+				}
+				"FolderFilter"		"tools\"
+			}
+			"
+				"xpos"		"		"
+				"442"		"
+			"
+				"ypos"		"		"
+				"194"		"
+			"
+				"wide"		"		"
+				"475"		"
+			"
+				"tall"		"		"
+				"380"		"
+		}
+		"
+				"soundrecordpanel.res"		"
+		{
+			"
+				"xpos"		"		"
+				"616"		"
+			"
+				"ypos"		"		"
+				"351"		"
+			"
+				"wide"		"		"
+				"363"		"
+			"
+				"tall"		"		"
+				"253"		"
+		}
+	}
+	"
+				"FriendsMainDialog"		"
+	{
+		"
+				"xpos"		"		"
+				"340"		"
+		"
+				"ypos"		"		"
+				"0"		"
+		"
+				"wide"		"		"
+				"252"		"
+		"
+				"tall"		"		"
+				"440"		"
+	}
+}
+"
+			}
+			"xpos"		"274"
+			"ypos"		"194"
+			"wide"		"475"
+			"tall"		"380"
+		}
+		"soundrecordpanel.res"
+		{
+			"xpos"		"360"
+			"ypos"		"281"
+			"wide"		"303"
+			"tall"		"206"
+		}
+		"mdlpicker.res"
+		{
+			"FileBrowserSplitter"
+			{
+				"child0"
+				{
+					"AssetSplitter"
+					{
+						"child1"
+						{
+							"AssetBrowser"
+							{
+								"0_hidden"		"0"
+								"0_width"		"52"
+								"1_hidden"		"0"
+								"1_width"		"238"
+							}
+						}
+						"0_splitter_pos"		"210.000000"
+						"1_splitter_pos"		"420.000000"
+					}
+				}
+				"child1"
+				{
+					"PreviewSplitter"
+					{
+						"child1"
+						{
+							"ViewsSheet"
+							{
+								"SequencesPage"
+								{
+									"SequencesList"
+									{
+										"0_hidden"		"0"
+										"0_width"		"52"
+									}
+								}
+								"ActivitiesPage"
+								{
+									"ActivitiesList"
+									{
+										"0_hidden"		"0"
+										"0_width"		"52"
+									}
+								}
+								"SkinsPage"
+								{
+									"SkinsList"
+									{
+										"0_hidden"		"0"
+										"0_width"		"52"
+									}
+								}
+								"InfoPage"
+								{
+									"PropData"
+									{
+										"0_hidden"		"0"
+										"0_width"		"250"
+										"1_hidden"		"0"
+										"1_width"		"52"
+									}
+								}
+							}
+						}
+						"0_splitter_pos"		"210.000000"
+						"1_splitter_pos"		"420.000000"
+					}
+				}
+				"0_splitter_pos"		"320.000000"
+				"1_splitter_pos"		"640.000000"
+			}
+		}
+		"mdlpickerframe.res"
+		{
+			"AssetPicker"
+			{
+				"FileBrowserSplitter"
+				{
+					"child0"
+					{
+						"AssetSplitter"
+						{
+							"child1"
+							{
+								"AssetBrowser"
+								{
+									"0_hidden"		"0"
+									"0_width"		"52"
+									"1_hidden"		"0"
+									"1_width"		"238"
+								}
+							}
+							"0_splitter_pos"		"210.000000"
+							"1_splitter_pos"		"420.000000"
+						}
+					}
+					"child1"
+					{
+						"PreviewSplitter"
+						{
+							"child1"
+							{
+								"ViewsSheet"
+								{
+									"SequencesPage"
+									{
+										"SequencesList"
+										{
+											"0_hidden"		"0"
+											"0_width"		"52"
+										}
+									}
+									"ActivitiesPage"
+									{
+										"ActivitiesList"
+										{
+											"0_hidden"		"0"
+											"0_width"		"52"
+										}
+									}
+									"SkinsPage"
+									{
+										"SkinsList"
+										{
+											"0_hidden"		"0"
+											"0_width"		"52"
+										}
+									}
+									"InfoPage"
+									{
+										"PropData"
+										{
+											"0_hidden"		"0"
+											"0_width"		"250"
+											"1_hidden"		"0"
+											"1_width"		"52"
+										}
+									}
+								}
+							}
+							"0_splitter_pos"		"210.000000"
+							"1_splitter_pos"		"420.000000"
+						}
+					}
+					"0_splitter_pos"		"320.000000"
+					"1_splitter_pos"		"640.000000"
+				}
+			}
+			"xpos"		"640"
+			"ypos"		"300"
+			"wide"		"640"
+			"tall"		"480"
+		}
+	}
+	"BuildModeDialog"
+	{
+		"xpos"		"42"
+		"ypos"		"172"
+		"wide"		"300"
+		"tall"		"420"
+	}
+}
