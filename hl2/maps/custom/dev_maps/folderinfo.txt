@@ -1,0 +1,3 @@
+"name"		"Dev maps"
+"author"	"Valve"
+"comment"	"Testing dev maps from build"

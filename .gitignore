@@ -4,3 +4,6 @@
 /hl2/screenshots
 /platform/config
 hl2/modelsounds.cache
+/platform
+*.cache
+/hl2/cfg
