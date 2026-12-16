@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "3710"
-	"mapversion" "1690"
+	"mapversion" "1691"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -44,7 +44,7 @@ viewsettings
 world
 {
 	"id" "1"
-	"mapversion" "1690"
+	"mapversion" "1691"
 	"classname" "worldspawn"
 	"skyname" "sky_wasteland02"
 	"maxpropscreenwidth" "-1"
@@ -247260,7 +247260,7 @@ entity
 {
 	"id" "594981"
 	"classname" "info_particle_system"
-	"angles" "0 270 0"
+	"angles" "0 0 0"
 	"effect_name" "portal_cleanser"
 	"start_active" "1"
 	"origin" "-256 -180 64"
@@ -248729,8 +248729,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[-218.399 -290.435 805.99]"
-		"look" "[-893.58 -356.638 445.267]"
+		"position" "[-284.378 -182.533 72.0906]"
+		"look" "[391.489 -187.251 -293.36]"
 	}
 }
 cordon

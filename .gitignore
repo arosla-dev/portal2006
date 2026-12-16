@@ -7,3 +7,7 @@ hl2/modelsounds.cache
 /platform
 *.cache
 /hl2/cfg
+*.log
+*.prt
+*.vmx
+*.cache
